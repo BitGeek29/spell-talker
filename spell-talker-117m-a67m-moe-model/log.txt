@@ -1,0 +1,726 @@
+Device: cuda
+Checkpoint target: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Copying token file to local instance storage...
+Loaded token dataset: 462,302,769 tokens
+No checkpoint found. Starting from scratch.
+torch.compile enabled successfully.
+Starting training loop from step 0...
+W1101 13:41:13.084000 3438 torch/_inductor/utils.py:1731] [1/0_1] Not enough SMs to use max_autotune_gemm mode
+Step   100/50000 | CE: 8.0145 | Aux: 16.0509 | Speed: 1350.1 ms/step | Throughput: 24,271 tok/s | LR: 3.00e-05 | Peak VRAM: 12.44 GB
+Step   200/50000 | CE: 6.0055 | Aux: 16.0012 | Speed: 1186.6 ms/step | Throughput: 27,616 tok/s | LR: 6.00e-05 | Peak VRAM: 12.44 GB
+Step   300/50000 | CE: 5.9518 | Aux: 16.0012 | Speed: 1178.7 ms/step | Throughput: 27,801 tok/s | LR: 9.00e-05 | Peak VRAM: 12.44 GB
+Step   400/50000 | CE: 5.9716 | Aux: 16.0086 | Speed: 1174.8 ms/step | Throughput: 27,892 tok/s | LR: 1.20e-04 | Peak VRAM: 12.44 GB
+Step   500/50000 | CE: 5.9236 | Aux: 16.5080 | Speed: 1173.6 ms/step | Throughput: 27,922 tok/s | LR: 1.50e-04 | Peak VRAM: 12.44 GB
+--> Checkpoint saved at step 500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step   600/50000 | CE: 5.8845 | Aux: 16.8705 | Speed: 1182.4 ms/step | Throughput: 27,712 tok/s | LR: 1.80e-04 | Peak VRAM: 12.44 GB
+Step   700/50000 | CE: 5.7861 | Aux: 17.5635 | Speed: 1176.5 ms/step | Throughput: 27,851 tok/s | LR: 2.10e-04 | Peak VRAM: 12.44 GB
+Step   800/50000 | CE: 5.3863 | Aux: 16.0320 | Speed: 1176.0 ms/step | Throughput: 27,863 tok/s | LR: 2.40e-04 | Peak VRAM: 12.44 GB
+Step   900/50000 | CE: 4.8965 | Aux: 15.9275 | Speed: 1180.1 ms/step | Throughput: 27,768 tok/s | LR: 2.70e-04 | Peak VRAM: 12.44 GB
+Step  1000/50000 | CE: 4.7205 | Aux: 15.9523 | Speed: 1179.3 ms/step | Throughput: 27,785 tok/s | LR: 3.00e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 1000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  1100/50000 | CE: 4.5199 | Aux: 15.9696 | Speed: 1207.4 ms/step | Throughput: 27,140 tok/s | LR: 3.30e-04 | Peak VRAM: 12.45 GB
+Step  1200/50000 | CE: 4.4926 | Aux: 15.9777 | Speed: 1181.8 ms/step | Throughput: 27,727 tok/s | LR: 3.60e-04 | Peak VRAM: 12.45 GB
+Step  1300/50000 | CE: 4.3911 | Aux: 15.9495 | Speed: 1182.1 ms/step | Throughput: 27,721 tok/s | LR: 3.90e-04 | Peak VRAM: 12.45 GB
+Step  1400/50000 | CE: 4.4382 | Aux: 15.9716 | Speed: 1182.4 ms/step | Throughput: 27,713 tok/s | LR: 4.20e-04 | Peak VRAM: 12.45 GB
+Step  1500/50000 | CE: 4.3857 | Aux: 15.9986 | Speed: 1182.2 ms/step | Throughput: 27,718 tok/s | LR: 4.50e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 1500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  1600/50000 | CE: 4.3250 | Aux: 16.0763 | Speed: 1220.5 ms/step | Throughput: 26,848 tok/s | LR: 4.80e-04 | Peak VRAM: 12.45 GB
+Step  1700/50000 | CE: 4.1921 | Aux: 16.0629 | Speed: 1190.2 ms/step | Throughput: 27,531 tok/s | LR: 5.10e-04 | Peak VRAM: 12.45 GB
+Step  1800/50000 | CE: 4.1462 | Aux: 16.0205 | Speed: 1187.2 ms/step | Throughput: 27,601 tok/s | LR: 5.40e-04 | Peak VRAM: 12.45 GB
+Step  1900/50000 | CE: 4.0952 | Aux: 16.0395 | Speed: 1184.9 ms/step | Throughput: 27,656 tok/s | LR: 5.70e-04 | Peak VRAM: 12.45 GB
+Step  2000/50000 | CE: 4.4113 | Aux: 16.0714 | Speed: 1183.4 ms/step | Throughput: 27,690 tok/s | LR: 6.00e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 2000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  2100/50000 | CE: 3.9134 | Aux: 16.0546 | Speed: 1237.8 ms/step | Throughput: 26,472 tok/s | LR: 6.00e-04 | Peak VRAM: 12.45 GB
+Step  2200/50000 | CE: 3.8456 | Aux: 16.1497 | Speed: 1194.8 ms/step | Throughput: 27,425 tok/s | LR: 6.00e-04 | Peak VRAM: 12.45 GB
+Step  2300/50000 | CE: 3.8111 | Aux: 16.1927 | Speed: 1190.8 ms/step | Throughput: 27,519 tok/s | LR: 6.00e-04 | Peak VRAM: 12.45 GB
+Step  2400/50000 | CE: 3.6016 | Aux: 16.2050 | Speed: 1189.7 ms/step | Throughput: 27,543 tok/s | LR: 6.00e-04 | Peak VRAM: 12.45 GB
+Step  2500/50000 | CE: 3.5367 | Aux: 16.1262 | Speed: 1184.9 ms/step | Throughput: 27,655 tok/s | LR: 6.00e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 2500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  2600/50000 | CE: 3.4354 | Aux: 16.1142 | Speed: 1205.0 ms/step | Throughput: 27,192 tok/s | LR: 6.00e-04 | Peak VRAM: 12.45 GB
+Step  2700/50000 | CE: 3.3433 | Aux: 16.1178 | Speed: 1189.2 ms/step | Throughput: 27,554 tok/s | LR: 6.00e-04 | Peak VRAM: 12.45 GB
+Step  2800/50000 | CE: 3.3184 | Aux: 16.1145 | Speed: 1188.2 ms/step | Throughput: 27,578 tok/s | LR: 6.00e-04 | Peak VRAM: 12.45 GB
+Step  2900/50000 | CE: 3.2071 | Aux: 16.0330 | Speed: 1188.2 ms/step | Throughput: 27,579 tok/s | LR: 6.00e-04 | Peak VRAM: 12.45 GB
+Step  3000/50000 | CE: 3.2318 | Aux: 16.0281 | Speed: 1187.6 ms/step | Throughput: 27,591 tok/s | LR: 5.99e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 3000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  3100/50000 | CE: 3.1988 | Aux: 16.0473 | Speed: 1202.7 ms/step | Throughput: 27,244 tok/s | LR: 5.99e-04 | Peak VRAM: 12.45 GB
+Step  3200/50000 | CE: 3.2169 | Aux: 16.0713 | Speed: 1187.1 ms/step | Throughput: 27,604 tok/s | LR: 5.99e-04 | Peak VRAM: 12.45 GB
+Step  3300/50000 | CE: 3.0386 | Aux: 16.0814 | Speed: 1184.0 ms/step | Throughput: 27,676 tok/s | LR: 5.99e-04 | Peak VRAM: 12.45 GB
+Step  3400/50000 | CE: 3.1362 | Aux: 16.1096 | Speed: 1185.8 ms/step | Throughput: 27,633 tok/s | LR: 5.99e-04 | Peak VRAM: 12.45 GB
+Step  3500/50000 | CE: 2.9404 | Aux: 16.0451 | Speed: 1185.5 ms/step | Throughput: 27,641 tok/s | LR: 5.99e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 3500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  3600/50000 | CE: 2.9045 | Aux: 16.0173 | Speed: 1217.3 ms/step | Throughput: 26,919 tok/s | LR: 5.99e-04 | Peak VRAM: 12.45 GB
+Step  3700/50000 | CE: 2.8402 | Aux: 16.0071 | Speed: 1186.6 ms/step | Throughput: 27,615 tok/s | LR: 5.98e-04 | Peak VRAM: 12.45 GB
+Step  3800/50000 | CE: 2.8255 | Aux: 16.0118 | Speed: 1186.0 ms/step | Throughput: 27,630 tok/s | LR: 5.98e-04 | Peak VRAM: 12.45 GB
+Step  3900/50000 | CE: 2.7483 | Aux: 16.0251 | Speed: 1188.7 ms/step | Throughput: 27,567 tok/s | LR: 5.98e-04 | Peak VRAM: 12.45 GB
+Step  4000/50000 | CE: 2.7183 | Aux: 16.0345 | Speed: 1185.7 ms/step | Throughput: 27,637 tok/s | LR: 5.98e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 4000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  4100/50000 | CE: 2.6745 | Aux: 16.0368 | Speed: 1237.3 ms/step | Throughput: 26,483 tok/s | LR: 5.97e-04 | Peak VRAM: 12.45 GB
+Step  4200/50000 | CE: 2.6478 | Aux: 16.0320 | Speed: 1209.2 ms/step | Throughput: 27,099 tok/s | LR: 5.97e-04 | Peak VRAM: 12.45 GB
+Step  4300/50000 | CE: 2.5927 | Aux: 16.0035 | Speed: 1197.8 ms/step | Throughput: 27,357 tok/s | LR: 5.97e-04 | Peak VRAM: 12.45 GB
+Step  4400/50000 | CE: 2.5093 | Aux: 15.9953 | Speed: 1192.9 ms/step | Throughput: 27,469 tok/s | LR: 5.97e-04 | Peak VRAM: 12.45 GB
+Step  4500/50000 | CE: 2.4114 | Aux: 16.0063 | Speed: 1190.6 ms/step | Throughput: 27,522 tok/s | LR: 5.96e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 4500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  4600/50000 | CE: 2.4532 | Aux: 16.0034 | Speed: 1216.9 ms/step | Throughput: 26,928 tok/s | LR: 5.96e-04 | Peak VRAM: 12.45 GB
+Step  4700/50000 | CE: 2.3541 | Aux: 15.9775 | Speed: 1194.5 ms/step | Throughput: 27,432 tok/s | LR: 5.96e-04 | Peak VRAM: 12.45 GB
+Step  4800/50000 | CE: 2.3371 | Aux: 15.9968 | Speed: 1192.3 ms/step | Throughput: 27,484 tok/s | LR: 5.95e-04 | Peak VRAM: 12.45 GB
+Step  4900/50000 | CE: 2.2285 | Aux: 16.0078 | Speed: 1190.6 ms/step | Throughput: 27,522 tok/s | LR: 5.95e-04 | Peak VRAM: 12.45 GB
+Step  5000/50000 | CE: 2.3242 | Aux: 15.9870 | Speed: 1189.8 ms/step | Throughput: 27,541 tok/s | LR: 5.95e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 5000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  5100/50000 | CE: 2.2942 | Aux: 16.0114 | Speed: 1216.3 ms/step | Throughput: 26,940 tok/s | LR: 5.94e-04 | Peak VRAM: 12.45 GB
+Step  5200/50000 | CE: 2.1793 | Aux: 16.0197 | Speed: 1189.2 ms/step | Throughput: 27,555 tok/s | LR: 5.94e-04 | Peak VRAM: 12.45 GB
+Step  5300/50000 | CE: 2.2302 | Aux: 15.9836 | Speed: 1190.0 ms/step | Throughput: 27,536 tok/s | LR: 5.94e-04 | Peak VRAM: 12.45 GB
+Step  5400/50000 | CE: 2.1369 | Aux: 15.9753 | Speed: 1189.9 ms/step | Throughput: 27,539 tok/s | LR: 5.93e-04 | Peak VRAM: 12.45 GB
+Step  5500/50000 | CE: 2.1614 | Aux: 16.0142 | Speed: 1188.1 ms/step | Throughput: 27,581 tok/s | LR: 5.93e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 5500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  5600/50000 | CE: 2.2089 | Aux: 16.0087 | Speed: 1208.5 ms/step | Throughput: 27,114 tok/s | LR: 5.93e-04 | Peak VRAM: 12.45 GB
+Step  5700/50000 | CE: 2.0770 | Aux: 15.9927 | Speed: 1192.3 ms/step | Throughput: 27,483 tok/s | LR: 5.92e-04 | Peak VRAM: 12.45 GB
+Step  5800/50000 | CE: 2.0507 | Aux: 16.0268 | Speed: 1189.7 ms/step | Throughput: 27,544 tok/s | LR: 5.92e-04 | Peak VRAM: 12.45 GB
+Step  5900/50000 | CE: 2.0678 | Aux: 15.9938 | Speed: 1189.9 ms/step | Throughput: 27,538 tok/s | LR: 5.91e-04 | Peak VRAM: 12.45 GB
+Step  6000/50000 | CE: 1.9993 | Aux: 16.0282 | Speed: 1188.6 ms/step | Throughput: 27,568 tok/s | LR: 5.91e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 6000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  6100/50000 | CE: 2.0382 | Aux: 15.9987 | Speed: 1227.2 ms/step | Throughput: 26,702 tok/s | LR: 5.90e-04 | Peak VRAM: 12.45 GB
+Step  6200/50000 | CE: 2.0284 | Aux: 16.0089 | Speed: 1198.9 ms/step | Throughput: 27,332 tok/s | LR: 5.90e-04 | Peak VRAM: 12.45 GB
+Step  6300/50000 | CE: 1.9928 | Aux: 15.9857 | Speed: 1196.9 ms/step | Throughput: 27,378 tok/s | LR: 5.89e-04 | Peak VRAM: 12.45 GB
+Step  6400/50000 | CE: 1.9718 | Aux: 16.0061 | Speed: 1194.1 ms/step | Throughput: 27,441 tok/s | LR: 5.89e-04 | Peak VRAM: 12.45 GB
+Step  6500/50000 | CE: 1.9815 | Aux: 15.9787 | Speed: 1191.6 ms/step | Throughput: 27,499 tok/s | LR: 5.88e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 6500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  6600/50000 | CE: 1.9488 | Aux: 15.9749 | Speed: 1213.7 ms/step | Throughput: 26,999 tok/s | LR: 5.88e-04 | Peak VRAM: 12.45 GB
+Step  6700/50000 | CE: 1.9661 | Aux: 16.0066 | Speed: 1194.8 ms/step | Throughput: 27,426 tok/s | LR: 5.87e-04 | Peak VRAM: 12.45 GB
+Step  6800/50000 | CE: 2.0065 | Aux: 16.0224 | Speed: 1192.7 ms/step | Throughput: 27,474 tok/s | LR: 5.87e-04 | Peak VRAM: 12.45 GB
+Step  6900/50000 | CE: 1.9290 | Aux: 16.0289 | Speed: 1190.5 ms/step | Throughput: 27,525 tok/s | LR: 5.86e-04 | Peak VRAM: 12.45 GB
+Step  7000/50000 | CE: 1.9272 | Aux: 15.9777 | Speed: 1190.1 ms/step | Throughput: 27,533 tok/s | LR: 5.86e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 7000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  7100/50000 | CE: 1.9600 | Aux: 16.0368 | Speed: 1227.3 ms/step | Throughput: 26,699 tok/s | LR: 5.85e-04 | Peak VRAM: 12.45 GB
+Step  7200/50000 | CE: 1.9739 | Aux: 15.9997 | Speed: 1194.7 ms/step | Throughput: 27,428 tok/s | LR: 5.85e-04 | Peak VRAM: 12.45 GB
+Step  7300/50000 | CE: 1.9515 | Aux: 15.9993 | Speed: 1191.9 ms/step | Throughput: 27,492 tok/s | LR: 5.84e-04 | Peak VRAM: 12.45 GB
+Step  7400/50000 | CE: 1.9356 | Aux: 16.0256 | Speed: 1190.6 ms/step | Throughput: 27,522 tok/s | LR: 5.83e-04 | Peak VRAM: 12.45 GB
+Step  7500/50000 | CE: 1.9168 | Aux: 16.0143 | Speed: 1191.6 ms/step | Throughput: 27,500 tok/s | LR: 5.83e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 7500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  7600/50000 | CE: 1.8740 | Aux: 16.0021 | Speed: 1225.8 ms/step | Throughput: 26,732 tok/s | LR: 5.82e-04 | Peak VRAM: 12.45 GB
+Step  7700/50000 | CE: 1.8690 | Aux: 15.9738 | Speed: 1197.4 ms/step | Throughput: 27,365 tok/s | LR: 5.81e-04 | Peak VRAM: 12.45 GB
+Step  7800/50000 | CE: 1.7693 | Aux: 15.9976 | Speed: 1196.5 ms/step | Throughput: 27,386 tok/s | LR: 5.81e-04 | Peak VRAM: 12.45 GB
+Step  7900/50000 | CE: 1.9569 | Aux: 15.9971 | Speed: 1192.8 ms/step | Throughput: 27,472 tok/s | LR: 5.80e-04 | Peak VRAM: 12.45 GB
+Step  8000/50000 | CE: 1.8189 | Aux: 15.9912 | Speed: 1193.4 ms/step | Throughput: 27,457 tok/s | LR: 5.79e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 8000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  8100/50000 | CE: 1.8438 | Aux: 16.0366 | Speed: 1261.2 ms/step | Throughput: 25,982 tok/s | LR: 5.79e-04 | Peak VRAM: 12.45 GB
+Step  8200/50000 | CE: 1.8102 | Aux: 16.0254 | Speed: 1212.3 ms/step | Throughput: 27,029 tok/s | LR: 5.78e-04 | Peak VRAM: 12.45 GB
+Step  8300/50000 | CE: 1.7715 | Aux: 16.0351 | Speed: 1201.9 ms/step | Throughput: 27,263 tok/s | LR: 5.77e-04 | Peak VRAM: 12.45 GB
+Step  8400/50000 | CE: 1.8898 | Aux: 16.0196 | Speed: 1197.9 ms/step | Throughput: 27,355 tok/s | LR: 5.77e-04 | Peak VRAM: 12.45 GB
+Step  8500/50000 | CE: 1.8627 | Aux: 16.0242 | Speed: 1195.8 ms/step | Throughput: 27,402 tok/s | LR: 5.76e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 8500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  8600/50000 | CE: 1.9007 | Aux: 15.9944 | Speed: 1246.3 ms/step | Throughput: 26,292 tok/s | LR: 5.75e-04 | Peak VRAM: 12.45 GB
+Step  8700/50000 | CE: 1.8604 | Aux: 16.0131 | Speed: 1215.3 ms/step | Throughput: 26,962 tok/s | LR: 5.74e-04 | Peak VRAM: 12.45 GB
+Step  8800/50000 | CE: 1.8061 | Aux: 16.0262 | Speed: 1204.0 ms/step | Throughput: 27,216 tok/s | LR: 5.74e-04 | Peak VRAM: 12.45 GB
+Step  8900/50000 | CE: 1.7575 | Aux: 16.0085 | Speed: 1198.8 ms/step | Throughput: 27,333 tok/s | LR: 5.73e-04 | Peak VRAM: 12.45 GB
+Step  9000/50000 | CE: 1.7494 | Aux: 15.9828 | Speed: 1196.4 ms/step | Throughput: 27,390 tok/s | LR: 5.72e-04 | Peak VRAM: 12.45 GB
+--> Checkpoint saved at step 9000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  9100/50000 | CE: 1.7766 | Aux: 16.0150 | Speed: 1219.3 ms/step | Throughput: 26,875 tok/s | LR: 5.71e-04 | Peak VRAM: 12.45 GB
+Step  9200/50000 | CE: 1.8530 | Aux: 16.0156 | Speed: 1198.9 ms/step | Throughput: 27,332 tok/s | LR: 5.71e-04 | Peak VRAM: 12.45 GB
+
+
+
+
+
+
+
+Device: cuda
+Checkpoint target: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Copying token file to local instance storage...
+Loaded token dataset: 462,302,769 tokens
+Loading checkpoint: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Checkpoint step: 9000
+Resuming at loop step: 9000
+Restored learning rate: 5.721556e-04
+torch.compile enabled successfully.
+Starting training loop from step 9000...
+W1105 23:24:15.315000 544 torch/_inductor/utils.py:1731] [1/0_1] Not enough SMs to use max_autotune_gemm mode
+Step  9100/50000 | CE: 1.7788 | Aux: 16.0157 | Speed: 1417.7 ms/step | Throughput: 23,114 tok/s | LR: 5.71e-04 | Peak VRAM: 7.61 GB
+Step  9200/50000 | CE: 1.8518 | Aux: 16.0233 | Speed: 1356.9 ms/step | Throughput: 24,150 tok/s | LR: 5.71e-04 | Peak VRAM: 7.61 GB
+Step  9300/50000 | CE: 1.7861 | Aux: 16.0021 | Speed: 1396.1 ms/step | Throughput: 23,471 tok/s | LR: 5.70e-04 | Peak VRAM: 7.61 GB
+Step  9400/50000 | CE: 1.7870 | Aux: 16.0158 | Speed: 1403.5 ms/step | Throughput: 23,348 tok/s | LR: 5.69e-04 | Peak VRAM: 7.61 GB
+Step  9500/50000 | CE: 1.7021 | Aux: 16.0127 | Speed: 1401.2 ms/step | Throughput: 23,385 tok/s | LR: 5.68e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 9500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step  9600/50000 | CE: 1.7498 | Aux: 15.9966 | Speed: 1406.1 ms/step | Throughput: 23,303 tok/s | LR: 5.67e-04 | Peak VRAM: 7.61 GB
+Step  9700/50000 | CE: 1.7399 | Aux: 15.9763 | Speed: 1404.6 ms/step | Throughput: 23,329 tok/s | LR: 5.66e-04 | Peak VRAM: 7.61 GB
+Step  9800/50000 | CE: 1.7511 | Aux: 16.0290 | Speed: 1413.0 ms/step | Throughput: 23,190 tok/s | LR: 5.66e-04 | Peak VRAM: 7.61 GB
+Step  9900/50000 | CE: 1.7892 | Aux: 16.0105 | Speed: 1415.0 ms/step | Throughput: 23,157 tok/s | LR: 5.65e-04 | Peak VRAM: 7.61 GB
+Step 10000/50000 | CE: 1.8114 | Aux: 15.9816 | Speed: 1410.5 ms/step | Throughput: 23,231 tok/s | LR: 5.64e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 10000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 10100/50000 | CE: 1.7631 | Aux: 16.0101 | Speed: 1414.6 ms/step | Throughput: 23,164 tok/s | LR: 5.63e-04 | Peak VRAM: 7.61 GB
+Step 10200/50000 | CE: 1.8314 | Aux: 16.0392 | Speed: 1405.5 ms/step | Throughput: 23,315 tok/s | LR: 5.62e-04 | Peak VRAM: 7.61 GB
+Step 10300/50000 | CE: 1.7642 | Aux: 16.0110 | Speed: 1403.9 ms/step | Throughput: 23,340 tok/s | LR: 5.61e-04 | Peak VRAM: 7.61 GB
+Step 10400/50000 | CE: 1.7689 | Aux: 15.9696 | Speed: 1407.3 ms/step | Throughput: 23,284 tok/s | LR: 5.60e-04 | Peak VRAM: 7.61 GB
+Step 10500/50000 | CE: 1.7604 | Aux: 16.0393 | Speed: 1404.6 ms/step | Throughput: 23,329 tok/s | LR: 5.59e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 10500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 10600/50000 | CE: 1.8706 | Aux: 16.0298 | Speed: 1413.6 ms/step | Throughput: 23,181 tok/s | LR: 5.58e-04 | Peak VRAM: 7.61 GB
+Step 10700/50000 | CE: 1.6858 | Aux: 16.0219 | Speed: 1416.7 ms/step | Throughput: 23,129 tok/s | LR: 5.57e-04 | Peak VRAM: 7.61 GB
+Step 10800/50000 | CE: 1.7828 | Aux: 16.0536 | Speed: 1412.9 ms/step | Throughput: 23,192 tok/s | LR: 5.56e-04 | Peak VRAM: 7.61 GB
+Step 10900/50000 | CE: 1.7408 | Aux: 16.0157 | Speed: 1405.0 ms/step | Throughput: 23,322 tok/s | LR: 5.55e-04 | Peak VRAM: 7.61 GB
+Step 11000/50000 | CE: 1.6652 | Aux: 15.9963 | Speed: 1397.5 ms/step | Throughput: 23,448 tok/s | LR: 5.55e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 11000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 11100/50000 | CE: 1.8193 | Aux: 16.0160 | Speed: 1413.8 ms/step | Throughput: 23,177 tok/s | LR: 5.54e-04 | Peak VRAM: 7.61 GB
+Step 11200/50000 | CE: 1.7287 | Aux: 16.0308 | Speed: 1397.5 ms/step | Throughput: 23,448 tok/s | LR: 5.53e-04 | Peak VRAM: 7.61 GB
+Step 11300/50000 | CE: 1.6576 | Aux: 16.0153 | Speed: 1391.7 ms/step | Throughput: 23,545 tok/s | LR: 5.52e-04 | Peak VRAM: 7.61 GB
+Step 11400/50000 | CE: 1.7971 | Aux: 15.9893 | Speed: 1387.4 ms/step | Throughput: 23,619 tok/s | LR: 5.51e-04 | Peak VRAM: 7.61 GB
+Step 11500/50000 | CE: 1.6680 | Aux: 16.0207 | Speed: 1385.5 ms/step | Throughput: 23,651 tok/s | LR: 5.49e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 11500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 11600/50000 | CE: 1.6090 | Aux: 16.0185 | Speed: 1401.8 ms/step | Throughput: 23,376 tok/s | LR: 5.48e-04 | Peak VRAM: 7.61 GB
+Step 11700/50000 | CE: 1.7364 | Aux: 16.0266 | Speed: 1398.3 ms/step | Throughput: 23,434 tok/s | LR: 5.47e-04 | Peak VRAM: 7.61 GB
+Step 11800/50000 | CE: 1.7076 | Aux: 15.9988 | Speed: 1407.6 ms/step | Throughput: 23,279 tok/s | LR: 5.46e-04 | Peak VRAM: 7.61 GB
+Step 11900/50000 | CE: 1.6316 | Aux: 16.0005 | Speed: 1409.6 ms/step | Throughput: 23,247 tok/s | LR: 5.45e-04 | Peak VRAM: 7.61 GB
+Step 12000/50000 | CE: 1.7479 | Aux: 16.0403 | Speed: 1409.8 ms/step | Throughput: 23,243 tok/s | LR: 5.44e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 12000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 12100/50000 | CE: 1.6028 | Aux: 16.0320 | Speed: 1419.5 ms/step | Throughput: 23,085 tok/s | LR: 5.43e-04 | Peak VRAM: 7.61 GB
+Step 12200/50000 | CE: 1.6901 | Aux: 16.0058 | Speed: 1408.4 ms/step | Throughput: 23,267 tok/s | LR: 5.42e-04 | Peak VRAM: 7.61 GB
+Step 12300/50000 | CE: 1.6064 | Aux: 16.0232 | Speed: 1410.2 ms/step | Throughput: 23,236 tok/s | LR: 5.41e-04 | Peak VRAM: 7.61 GB
+Step 12400/50000 | CE: 1.6437 | Aux: 16.0609 | Speed: 1412.7 ms/step | Throughput: 23,195 tok/s | LR: 5.40e-04 | Peak VRAM: 7.61 GB
+Step 12500/50000 | CE: 1.6669 | Aux: 15.9998 | Speed: 1415.5 ms/step | Throughput: 23,149 tok/s | LR: 5.39e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 12500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 12600/50000 | CE: 1.7049 | Aux: 16.0235 | Speed: 1423.8 ms/step | Throughput: 23,015 tok/s | LR: 5.38e-04 | Peak VRAM: 7.61 GB
+Step 12700/50000 | CE: 1.6457 | Aux: 16.0164 | Speed: 1415.4 ms/step | Throughput: 23,150 tok/s | LR: 5.36e-04 | Peak VRAM: 7.61 GB
+Step 12800/50000 | CE: 1.6056 | Aux: 16.0037 | Speed: 1415.6 ms/step | Throughput: 23,148 tok/s | LR: 5.35e-04 | Peak VRAM: 7.61 GB
+Step 12900/50000 | CE: 1.5217 | Aux: 16.0034 | Speed: 1416.1 ms/step | Throughput: 23,139 tok/s | LR: 5.34e-04 | Peak VRAM: 7.61 GB
+Step 13000/50000 | CE: 1.7068 | Aux: 16.0006 | Speed: 1415.7 ms/step | Throughput: 23,146 tok/s | LR: 5.33e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 13000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 13100/50000 | CE: 1.7082 | Aux: 16.0228 | Speed: 1423.3 ms/step | Throughput: 23,022 tok/s | LR: 5.32e-04 | Peak VRAM: 7.61 GB
+Step 13200/50000 | CE: 1.6202 | Aux: 16.0272 | Speed: 1410.2 ms/step | Throughput: 23,236 tok/s | LR: 5.31e-04 | Peak VRAM: 7.61 GB
+Step 13300/50000 | CE: 1.6878 | Aux: 15.9889 | Speed: 1412.1 ms/step | Throughput: 23,205 tok/s | LR: 5.29e-04 | Peak VRAM: 7.61 GB
+Step 13400/50000 | CE: 1.6442 | Aux: 16.0050 | Speed: 1415.4 ms/step | Throughput: 23,152 tok/s | LR: 5.28e-04 | Peak VRAM: 7.61 GB
+Step 13500/50000 | CE: 1.6791 | Aux: 16.0161 | Speed: 1412.6 ms/step | Throughput: 23,198 tok/s | LR: 5.27e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 13500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 13600/50000 | CE: 1.6816 | Aux: 15.9831 | Speed: 1418.6 ms/step | Throughput: 23,099 tok/s | LR: 5.26e-04 | Peak VRAM: 7.61 GB
+Step 13700/50000 | CE: 1.6232 | Aux: 16.0112 | Speed: 1410.3 ms/step | Throughput: 23,234 tok/s | LR: 5.25e-04 | Peak VRAM: 7.61 GB
+Step 13800/50000 | CE: 1.5357 | Aux: 16.0343 | Speed: 1411.8 ms/step | Throughput: 23,211 tok/s | LR: 5.23e-04 | Peak VRAM: 7.61 GB
+Step 13900/50000 | CE: 1.6236 | Aux: 16.0394 | Speed: 1412.6 ms/step | Throughput: 23,196 tok/s | LR: 5.22e-04 | Peak VRAM: 7.61 GB
+Step 14000/50000 | CE: 1.6182 | Aux: 16.0480 | Speed: 1411.6 ms/step | Throughput: 23,213 tok/s | LR: 5.21e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 14000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 14100/50000 | CE: 1.6240 | Aux: 16.0210 | Speed: 1417.2 ms/step | Throughput: 23,121 tok/s | LR: 5.20e-04 | Peak VRAM: 7.61 GB
+Step 14200/50000 | CE: 1.6495 | Aux: 16.0049 | Speed: 1411.9 ms/step | Throughput: 23,209 tok/s | LR: 5.18e-04 | Peak VRAM: 7.61 GB
+Step 14300/50000 | CE: 1.6373 | Aux: 15.9845 | Speed: 1414.2 ms/step | Throughput: 23,171 tok/s | LR: 5.17e-04 | Peak VRAM: 7.61 GB
+Step 14400/50000 | CE: 1.7478 | Aux: 16.0056 | Speed: 1414.0 ms/step | Throughput: 23,173 tok/s | LR: 5.16e-04 | Peak VRAM: 7.61 GB
+Step 14500/50000 | CE: 1.5508 | Aux: 15.9739 | Speed: 1406.0 ms/step | Throughput: 23,306 tok/s | LR: 5.15e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 14500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 14600/50000 | CE: 1.5978 | Aux: 16.0112 | Speed: 1403.6 ms/step | Throughput: 23,346 tok/s | LR: 5.13e-04 | Peak VRAM: 7.61 GB
+Step 14700/50000 | CE: 1.5603 | Aux: 15.9892 | Speed: 1391.4 ms/step | Throughput: 23,551 tok/s | LR: 5.12e-04 | Peak VRAM: 7.61 GB
+Step 14800/50000 | CE: 1.6016 | Aux: 15.9700 | Speed: 1399.2 ms/step | Throughput: 23,420 tok/s | LR: 5.11e-04 | Peak VRAM: 7.61 GB
+Step 14900/50000 | CE: 1.5803 | Aux: 15.9703 | Speed: 1404.3 ms/step | Throughput: 23,333 tok/s | LR: 5.09e-04 | Peak VRAM: 7.61 GB
+Step 15000/50000 | CE: 1.5709 | Aux: 15.9887 | Speed: 1403.1 ms/step | Throughput: 23,354 tok/s | LR: 5.08e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 15000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 15100/50000 | CE: 1.5404 | Aux: 16.0059 | Speed: 1408.2 ms/step | Throughput: 23,269 tok/s | LR: 5.07e-04 | Peak VRAM: 7.61 GB
+Step 15200/50000 | CE: 1.6402 | Aux: 16.0155 | Speed: 1400.9 ms/step | Throughput: 23,390 tok/s | LR: 5.05e-04 | Peak VRAM: 7.61 GB
+Step 15300/50000 | CE: 1.5458 | Aux: 16.0318 | Speed: 1403.5 ms/step | Throughput: 23,348 tok/s | LR: 5.04e-04 | Peak VRAM: 7.61 GB
+Step 15400/50000 | CE: 1.6768 | Aux: 15.9948 | Speed: 1406.3 ms/step | Throughput: 23,301 tok/s | LR: 5.03e-04 | Peak VRAM: 7.61 GB
+Step 15500/50000 | CE: 1.5807 | Aux: 16.0711 | Speed: 1405.1 ms/step | Throughput: 23,321 tok/s | LR: 5.01e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 15500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 15600/50000 | CE: 1.5554 | Aux: 15.9896 | Speed: 1408.8 ms/step | Throughput: 23,259 tok/s | LR: 5.00e-04 | Peak VRAM: 7.61 GB
+Step 15700/50000 | CE: 1.5525 | Aux: 15.9838 | Speed: 1403.5 ms/step | Throughput: 23,348 tok/s | LR: 4.99e-04 | Peak VRAM: 7.61 GB
+Step 15800/50000 | CE: 1.6321 | Aux: 15.9851 | Speed: 1403.2 ms/step | Throughput: 23,353 tok/s | LR: 4.97e-04 | Peak VRAM: 7.61 GB
+Step 15900/50000 | CE: 1.6340 | Aux: 16.0161 | Speed: 1402.9 ms/step | Throughput: 23,357 tok/s | LR: 4.96e-04 | Peak VRAM: 7.61 GB
+Step 16000/50000 | CE: 1.6429 | Aux: 15.9908 | Speed: 1404.6 ms/step | Throughput: 23,329 tok/s | LR: 4.94e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 16000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 16100/50000 | CE: 1.5263 | Aux: 16.0233 | Speed: 1407.7 ms/step | Throughput: 23,278 tok/s | LR: 4.93e-04 | Peak VRAM: 7.61 GB
+Step 16200/50000 | CE: 1.5820 | Aux: 15.9822 | Speed: 1402.0 ms/step | Throughput: 23,373 tok/s | LR: 4.92e-04 | Peak VRAM: 7.61 GB
+Step 16300/50000 | CE: 1.5976 | Aux: 15.9819 | Speed: 1400.0 ms/step | Throughput: 23,405 tok/s | LR: 4.90e-04 | Peak VRAM: 7.61 GB
+Step 16400/50000 | CE: 1.5559 | Aux: 16.0002 | Speed: 1401.8 ms/step | Throughput: 23,375 tok/s | LR: 4.89e-04 | Peak VRAM: 7.61 GB
+Step 16500/50000 | CE: 1.5811 | Aux: 15.9846 | Speed: 1399.9 ms/step | Throughput: 23,408 tok/s | LR: 4.87e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 16500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 16600/50000 | CE: 1.6074 | Aux: 15.9776 | Speed: 1404.4 ms/step | Throughput: 23,333 tok/s | LR: 4.86e-04 | Peak VRAM: 7.61 GB
+Step 16700/50000 | CE: 1.6092 | Aux: 15.9921 | Speed: 1395.9 ms/step | Throughput: 23,474 tok/s | LR: 4.84e-04 | Peak VRAM: 7.61 GB
+Step 16800/50000 | CE: 1.5840 | Aux: 16.0286 | Speed: 1398.2 ms/step | Throughput: 23,436 tok/s | LR: 4.83e-04 | Peak VRAM: 7.61 GB
+Step 16900/50000 | CE: 1.5778 | Aux: 15.9721 | Speed: 1400.3 ms/step | Throughput: 23,400 tok/s | LR: 4.81e-04 | Peak VRAM: 7.61 GB
+Step 17000/50000 | CE: 1.5361 | Aux: 15.9770 | Speed: 1400.9 ms/step | Throughput: 23,391 tok/s | LR: 4.80e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 17000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 17100/50000 | CE: 1.6696 | Aux: 16.0165 | Speed: 1411.6 ms/step | Throughput: 23,214 tok/s | LR: 4.79e-04 | Peak VRAM: 7.61 GB
+Step 17200/50000 | CE: 1.4539 | Aux: 16.0056 | Speed: 1391.6 ms/step | Throughput: 23,548 tok/s | LR: 4.77e-04 | Peak VRAM: 7.61 GB
+Step 17300/50000 | CE: 1.6094 | Aux: 15.9836 | Speed: 1430.5 ms/step | Throughput: 22,906 tok/s | LR: 4.76e-04 | Peak VRAM: 7.61 GB
+Step 17400/50000 | CE: 1.5433 | Aux: 15.9946 | Speed: 1403.5 ms/step | Throughput: 23,348 tok/s | LR: 4.74e-04 | Peak VRAM: 7.61 GB
+Step 17500/50000 | CE: 1.4789 | Aux: 16.0025 | Speed: 1394.0 ms/step | Throughput: 23,506 tok/s | LR: 4.73e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 17500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 17600/50000 | CE: 1.6047 | Aux: 16.0308 | Speed: 1424.9 ms/step | Throughput: 22,996 tok/s | LR: 4.71e-04 | Peak VRAM: 7.61 GB
+Step 17700/50000 | CE: 1.6151 | Aux: 15.9955 | Speed: 1404.2 ms/step | Throughput: 23,337 tok/s | LR: 4.70e-04 | Peak VRAM: 7.61 GB
+Step 17800/50000 | CE: 1.5582 | Aux: 16.0113 | Speed: 1403.6 ms/step | Throughput: 23,345 tok/s | LR: 4.68e-04 | Peak VRAM: 7.61 GB
+Step 17900/50000 | CE: 1.5289 | Aux: 16.0051 | Speed: 1404.7 ms/step | Throughput: 23,327 tok/s | LR: 4.67e-04 | Peak VRAM: 7.61 GB
+Step 18000/50000 | CE: 1.5386 | Aux: 15.9971 | Speed: 1402.8 ms/step | Throughput: 23,359 tok/s | LR: 4.65e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 18000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 18100/50000 | CE: 1.5296 | Aux: 16.0070 | Speed: 1409.0 ms/step | Throughput: 23,257 tok/s | LR: 4.63e-04 | Peak VRAM: 7.61 GB
+Step 18200/50000 | CE: 1.5430 | Aux: 15.9891 | Speed: 1393.2 ms/step | Throughput: 23,520 tok/s | LR: 4.62e-04 | Peak VRAM: 7.61 GB
+Step 18300/50000 | CE: 1.5440 | Aux: 16.0022 | Speed: 1405.4 ms/step | Throughput: 23,315 tok/s | LR: 4.60e-04 | Peak VRAM: 7.61 GB
+Step 18400/50000 | CE: 1.5676 | Aux: 15.9985 | Speed: 1399.5 ms/step | Throughput: 23,414 tok/s | LR: 4.59e-04 | Peak VRAM: 7.61 GB
+Step 18500/50000 | CE: 1.5048 | Aux: 16.0249 | Speed: 1400.6 ms/step | Throughput: 23,396 tok/s | LR: 4.57e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 18500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 18600/50000 | CE: 1.5154 | Aux: 16.0191 | Speed: 1388.8 ms/step | Throughput: 23,594 tok/s | LR: 4.56e-04 | Peak VRAM: 7.61 GB
+Step 18700/50000 | CE: 1.4949 | Aux: 15.9782 | Speed: 1404.5 ms/step | Throughput: 23,331 tok/s | LR: 4.54e-04 | Peak VRAM: 7.61 GB
+Step 18800/50000 | CE: 1.5039 | Aux: 15.9856 | Speed: 1413.0 ms/step | Throughput: 23,190 tok/s | LR: 4.53e-04 | Peak VRAM: 7.61 GB
+Step 18900/50000 | CE: 1.5609 | Aux: 15.9987 | Speed: 1415.6 ms/step | Throughput: 23,147 tok/s | LR: 4.51e-04 | Peak VRAM: 7.61 GB
+Step 19000/50000 | CE: 1.5558 | Aux: 16.0005 | Speed: 1414.4 ms/step | Throughput: 23,167 tok/s | LR: 4.49e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 19000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 19100/50000 | CE: 1.5167 | Aux: 15.9729 | Speed: 1426.0 ms/step | Throughput: 22,979 tok/s | LR: 4.48e-04 | Peak VRAM: 7.61 GB
+Step 19200/50000 | CE: 1.4656 | Aux: 16.0164 | Speed: 1410.3 ms/step | Throughput: 23,234 tok/s | LR: 4.46e-04 | Peak VRAM: 7.61 GB
+Step 19300/50000 | CE: 1.4283 | Aux: 16.0059 | Speed: 1405.2 ms/step | Throughput: 23,319 tok/s | LR: 4.45e-04 | Peak VRAM: 7.61 GB
+Step 19400/50000 | CE: 1.5721 | Aux: 16.0121 | Speed: 1405.2 ms/step | Throughput: 23,319 tok/s | LR: 4.43e-04 | Peak VRAM: 7.61 GB
+Step 19500/50000 | CE: 1.4779 | Aux: 16.0291 | Speed: 1406.5 ms/step | Throughput: 23,298 tok/s | LR: 4.41e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 19500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 19600/50000 | CE: 1.5014 | Aux: 15.9976 | Speed: 1415.2 ms/step | Throughput: 23,154 tok/s | LR: 4.40e-04 | Peak VRAM: 7.61 GB
+Step 19700/50000 | CE: 1.5114 | Aux: 15.9851 | Speed: 1403.0 ms/step | Throughput: 23,355 tok/s | LR: 4.38e-04 | Peak VRAM: 7.61 GB
+Step 19800/50000 | CE: 1.6442 | Aux: 16.0034 | Speed: 1411.3 ms/step | Throughput: 23,219 tok/s | LR: 4.37e-04 | Peak VRAM: 7.61 GB
+Step 19900/50000 | CE: 1.6179 | Aux: 16.0041 | Speed: 1407.7 ms/step | Throughput: 23,278 tok/s | LR: 4.35e-04 | Peak VRAM: 7.61 GB
+Step 20000/50000 | CE: 1.4705 | Aux: 16.0021 | Speed: 1413.0 ms/step | Throughput: 23,190 tok/s | LR: 4.33e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 20000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 20100/50000 | CE: 1.5273 | Aux: 16.0290 | Speed: 1417.1 ms/step | Throughput: 23,123 tok/s | LR: 4.32e-04 | Peak VRAM: 7.61 GB
+Step 20200/50000 | CE: 1.5019 | Aux: 16.0155 | Speed: 1411.7 ms/step | Throughput: 23,212 tok/s | LR: 4.30e-04 | Peak VRAM: 7.61 GB
+Step 20300/50000 | CE: 1.4457 | Aux: 16.0071 | Speed: 1413.3 ms/step | Throughput: 23,185 tok/s | LR: 4.28e-04 | Peak VRAM: 7.61 GB
+Step 20400/50000 | CE: 1.4789 | Aux: 16.0090 | Speed: 1412.9 ms/step | Throughput: 23,193 tok/s | LR: 4.27e-04 | Peak VRAM: 7.61 GB
+Step 20500/50000 | CE: 1.5267 | Aux: 15.9859 | Speed: 1411.8 ms/step | Throughput: 23,210 tok/s | LR: 4.25e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 20500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 20600/50000 | CE: 1.4839 | Aux: 15.9780 | Speed: 1442.7 ms/step | Throughput: 22,713 tok/s | LR: 4.24e-04 | Peak VRAM: 7.61 GB
+Step 20700/50000 | CE: 1.4753 | Aux: 15.9957 | Speed: 1415.0 ms/step | Throughput: 23,158 tok/s | LR: 4.22e-04 | Peak VRAM: 7.61 GB
+Step 20800/50000 | CE: 1.5300 | Aux: 15.9833 | Speed: 1414.1 ms/step | Throughput: 23,172 tok/s | LR: 4.20e-04 | Peak VRAM: 7.61 GB
+Step 20900/50000 | CE: 1.5527 | Aux: 15.9870 | Speed: 1414.8 ms/step | Throughput: 23,161 tok/s | LR: 4.19e-04 | Peak VRAM: 7.61 GB
+Step 21000/50000 | CE: 1.5406 | Aux: 15.9945 | Speed: 1417.2 ms/step | Throughput: 23,122 tok/s | LR: 4.17e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 21000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 21100/50000 | CE: 1.4832 | Aux: 15.9944 | Speed: 1416.1 ms/step | Throughput: 23,139 tok/s | LR: 4.15e-04 | Peak VRAM: 7.61 GB
+Step 21200/50000 | CE: 1.5591 | Aux: 15.9925 | Speed: 1398.5 ms/step | Throughput: 23,432 tok/s | LR: 4.14e-04 | Peak VRAM: 7.61 GB
+Step 21300/50000 | CE: 1.4761 | Aux: 16.0317 | Speed: 1393.2 ms/step | Throughput: 23,520 tok/s | LR: 4.12e-04 | Peak VRAM: 7.61 GB
+Step 21400/50000 | CE: 1.4966 | Aux: 16.0012 | Speed: 1388.4 ms/step | Throughput: 23,602 tok/s | LR: 4.10e-04 | Peak VRAM: 7.61 GB
+Step 21500/50000 | CE: 1.4683 | Aux: 16.0055 | Speed: 1397.9 ms/step | Throughput: 23,442 tok/s | LR: 4.08e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 21500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 21600/50000 | CE: 1.4689 | Aux: 15.9861 | Speed: 1404.9 ms/step | Throughput: 23,324 tok/s | LR: 4.07e-04 | Peak VRAM: 7.61 GB
+Step 21700/50000 | CE: 1.4509 | Aux: 16.0059 | Speed: 1397.2 ms/step | Throughput: 23,452 tok/s | LR: 4.05e-04 | Peak VRAM: 7.61 GB
+Step 21800/50000 | CE: 1.4461 | Aux: 15.9941 | Speed: 1394.3 ms/step | Throughput: 23,501 tok/s | LR: 4.03e-04 | Peak VRAM: 7.61 GB
+Step 21900/50000 | CE: 1.5102 | Aux: 15.9890 | Speed: 1395.9 ms/step | Throughput: 23,474 tok/s | LR: 4.02e-04 | Peak VRAM: 7.61 GB
+Step 22000/50000 | CE: 1.4815 | Aux: 16.0149 | Speed: 1393.0 ms/step | Throughput: 23,523 tok/s | LR: 4.00e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 22000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 22100/50000 | CE: 1.5134 | Aux: 15.9915 | Speed: 1398.6 ms/step | Throughput: 23,430 tok/s | LR: 3.98e-04 | Peak VRAM: 7.61 GB
+Step 22200/50000 | CE: 1.5174 | Aux: 16.0025 | Speed: 1393.2 ms/step | Throughput: 23,520 tok/s | LR: 3.97e-04 | Peak VRAM: 7.61 GB
+
+
+
+
+
+
+
+Device: cuda
+Checkpoint target: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Copying token file to local instance storage...
+Loaded token dataset: 462,302,769 tokens
+Loading checkpoint: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Checkpoint step: 23500
+Resuming at loop step: 23500
+Restored learning rate: 3.740690e-04
+torch.compile enabled successfully.
+Starting training loop from step 23500...
+W1107 18:31:11.137000 489 torch/_inductor/utils.py:1806] [1/0_1] Not enough SMs to use max_autotune_gemm mode
+Step 23600/50000 | CE: 1.4625 | Aux: 16.0048 | Speed: 1498.5 ms/step | Throughput: 21,867 tok/s | LR: 3.72e-04 | Peak VRAM: 7.59 GB
+Step 23700/50000 | CE: 1.3904 | Aux: 16.0439 | Speed: 1298.7 ms/step | Throughput: 25,232 tok/s | LR: 3.71e-04 | Peak VRAM: 7.60 GB
+Step 23800/50000 | CE: 1.4466 | Aux: 16.0145 | Speed: 1301.6 ms/step | Throughput: 25,176 tok/s | LR: 3.69e-04 | Peak VRAM: 7.60 GB
+Step 23900/50000 | CE: 1.4745 | Aux: 15.9792 | Speed: 1300.1 ms/step | Throughput: 25,204 tok/s | LR: 3.67e-04 | Peak VRAM: 7.60 GB
+Step 24000/50000 | CE: 1.5009 | Aux: 15.9993 | Speed: 1300.5 ms/step | Throughput: 25,196 tok/s | LR: 3.65e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 24000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 24100/50000 | CE: 1.4589 | Aux: 16.0162 | Speed: 1369.7 ms/step | Throughput: 23,923 tok/s | LR: 3.64e-04 | Peak VRAM: 7.60 GB
+Step 24200/50000 | CE: 1.5226 | Aux: 16.0052 | Speed: 1301.3 ms/step | Throughput: 25,182 tok/s | LR: 3.62e-04 | Peak VRAM: 7.60 GB
+Step 24300/50000 | CE: 1.4139 | Aux: 16.0056 | Speed: 1303.7 ms/step | Throughput: 25,135 tok/s | LR: 3.60e-04 | Peak VRAM: 7.60 GB
+Step 24400/50000 | CE: 1.4594 | Aux: 15.9942 | Speed: 1303.3 ms/step | Throughput: 25,142 tok/s | LR: 3.58e-04 | Peak VRAM: 7.60 GB
+Step 24500/50000 | CE: 1.4197 | Aux: 16.0130 | Speed: 1301.6 ms/step | Throughput: 25,175 tok/s | LR: 3.57e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 24500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 24600/50000 | CE: 1.5465 | Aux: 15.9933 | Speed: 1332.6 ms/step | Throughput: 24,589 tok/s | LR: 3.55e-04 | Peak VRAM: 7.60 GB
+Step 24700/50000 | CE: 1.3993 | Aux: 16.0039 | Speed: 1298.7 ms/step | Throughput: 25,231 tok/s | LR: 3.53e-04 | Peak VRAM: 7.60 GB
+Step 24800/50000 | CE: 1.5465 | Aux: 16.0015 | Speed: 1298.8 ms/step | Throughput: 25,230 tok/s | LR: 3.51e-04 | Peak VRAM: 7.60 GB
+Step 24900/50000 | CE: 1.4465 | Aux: 15.9865 | Speed: 1299.0 ms/step | Throughput: 25,226 tok/s | LR: 3.50e-04 | Peak VRAM: 7.60 GB
+Step 25000/50000 | CE: 1.4681 | Aux: 15.9972 | Speed: 1299.7 ms/step | Throughput: 25,211 tok/s | LR: 3.48e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 25000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 25100/50000 | CE: 1.4126 | Aux: 15.9858 | Speed: 1341.5 ms/step | Throughput: 24,427 tok/s | LR: 3.46e-04 | Peak VRAM: 7.60 GB
+Step 25200/50000 | CE: 1.3676 | Aux: 16.0088 | Speed: 1301.9 ms/step | Throughput: 25,170 tok/s | LR: 3.44e-04 | Peak VRAM: 7.60 GB
+Step 25300/50000 | CE: 1.5030 | Aux: 16.0174 | Speed: 1298.7 ms/step | Throughput: 25,232 tok/s | LR: 3.42e-04 | Peak VRAM: 7.60 GB
+Step 25400/50000 | CE: 1.3665 | Aux: 16.0048 | Speed: 1300.6 ms/step | Throughput: 25,194 tok/s | LR: 3.41e-04 | Peak VRAM: 7.60 GB
+Step 25500/50000 | CE: 1.4103 | Aux: 16.0063 | Speed: 1297.6 ms/step | Throughput: 25,253 tok/s | LR: 3.39e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 25500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 25600/50000 | CE: 1.4251 | Aux: 15.9963 | Speed: 1339.8 ms/step | Throughput: 24,457 tok/s | LR: 3.37e-04 | Peak VRAM: 7.60 GB
+Step 25700/50000 | CE: 1.4894 | Aux: 16.0003 | Speed: 1301.8 ms/step | Throughput: 25,172 tok/s | LR: 3.35e-04 | Peak VRAM: 7.60 GB
+Step 25800/50000 | CE: 1.4356 | Aux: 15.9794 | Speed: 1300.6 ms/step | Throughput: 25,195 tok/s | LR: 3.34e-04 | Peak VRAM: 7.60 GB
+Step 25900/50000 | CE: 1.4038 | Aux: 15.9892 | Speed: 1300.0 ms/step | Throughput: 25,206 tok/s | LR: 3.32e-04 | Peak VRAM: 7.60 GB
+Step 26000/50000 | CE: 1.4365 | Aux: 16.0025 | Speed: 1296.8 ms/step | Throughput: 25,269 tok/s | LR: 3.30e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 26000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 26100/50000 | CE: 1.4557 | Aux: 15.9901 | Speed: 1339.7 ms/step | Throughput: 24,460 tok/s | LR: 3.28e-04 | Peak VRAM: 7.60 GB
+Step 26200/50000 | CE: 1.4612 | Aux: 16.0095 | Speed: 1298.4 ms/step | Throughput: 25,238 tok/s | LR: 3.27e-04 | Peak VRAM: 7.60 GB
+Step 26300/50000 | CE: 1.3933 | Aux: 15.9903 | Speed: 1297.7 ms/step | Throughput: 25,250 tok/s | LR: 3.25e-04 | Peak VRAM: 7.60 GB
+Step 26400/50000 | CE: 1.5202 | Aux: 16.0001 | Speed: 1297.2 ms/step | Throughput: 25,261 tok/s | LR: 3.23e-04 | Peak VRAM: 7.60 GB
+Step 26500/50000 | CE: 1.4233 | Aux: 16.0012 | Speed: 1296.8 ms/step | Throughput: 25,269 tok/s | LR: 3.21e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 26500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 26600/50000 | CE: 1.4479 | Aux: 15.9866 | Speed: 1368.4 ms/step | Throughput: 23,946 tok/s | LR: 3.20e-04 | Peak VRAM: 7.60 GB
+Step 26700/50000 | CE: 1.3926 | Aux: 15.9990 | Speed: 1294.7 ms/step | Throughput: 25,309 tok/s | LR: 3.18e-04 | Peak VRAM: 7.60 GB
+Step 26800/50000 | CE: 1.3834 | Aux: 15.9928 | Speed: 1294.5 ms/step | Throughput: 25,313 tok/s | LR: 3.16e-04 | Peak VRAM: 7.60 GB
+Step 26900/50000 | CE: 1.4634 | Aux: 15.9929 | Speed: 1295.9 ms/step | Throughput: 25,286 tok/s | LR: 3.14e-04 | Peak VRAM: 7.60 GB
+Step 27000/50000 | CE: 1.4664 | Aux: 16.0028 | Speed: 1295.5 ms/step | Throughput: 25,295 tok/s | LR: 3.12e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 27000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 27100/50000 | CE: 1.4103 | Aux: 16.0191 | Speed: 1351.0 ms/step | Throughput: 24,254 tok/s | LR: 3.11e-04 | Peak VRAM: 7.60 GB
+Step 27200/50000 | CE: 1.4519 | Aux: 15.9930 | Speed: 1296.3 ms/step | Throughput: 25,279 tok/s | LR: 3.09e-04 | Peak VRAM: 7.60 GB
+Step 27300/50000 | CE: 1.3483 | Aux: 15.9821 | Speed: 1296.8 ms/step | Throughput: 25,268 tok/s | LR: 3.07e-04 | Peak VRAM: 7.60 GB
+Step 27400/50000 | CE: 1.4027 | Aux: 15.9866 | Speed: 1294.0 ms/step | Throughput: 25,323 tok/s | LR: 3.05e-04 | Peak VRAM: 7.60 GB
+Step 27500/50000 | CE: 1.4012 | Aux: 16.0114 | Speed: 1295.8 ms/step | Throughput: 25,288 tok/s | LR: 3.04e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 27500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 27600/50000 | CE: 1.3724 | Aux: 15.9852 | Speed: 1324.3 ms/step | Throughput: 24,743 tok/s | LR: 3.02e-04 | Peak VRAM: 7.60 GB
+
+
+
+
+
+
+
+Device: cuda
+Checkpoint target: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Copying token file to local instance storage...
+Loaded token dataset: 462,302,769 tokens
+Loading checkpoint: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Checkpoint step: 27500
+Resuming at loop step: 27500
+Restored learning rate: 3.036761e-04
+torch.compile enabled successfully.
+Starting training loop from step 27500...
+W1107 23:55:01.145000 1153 torch/_inductor/utils.py:1806] [1/0_1] Not enough SMs to use max_autotune_gemm mode
+Step 27600/50000 | CE: 1.3724 | Aux: 15.9887 | Speed: 1604.1 ms/step | Throughput: 20,427 tok/s | LR: 3.02e-04 | Peak VRAM: 7.60 GB
+Step 27700/50000 | CE: 1.4589 | Aux: 15.9938 | Speed: 1443.8 ms/step | Throughput: 22,696 tok/s | LR: 3.00e-04 | Peak VRAM: 7.60 GB
+Step 27800/50000 | CE: 1.3910 | Aux: 15.9914 | Speed: 1451.3 ms/step | Throughput: 22,579 tok/s | LR: 2.98e-04 | Peak VRAM: 7.60 GB
+Step 27900/50000 | CE: 1.4331 | Aux: 15.9854 | Speed: 1444.5 ms/step | Throughput: 22,685 tok/s | LR: 2.97e-04 | Peak VRAM: 7.60 GB
+Step 28000/50000 | CE: 1.3952 | Aux: 15.9946 | Speed: 1449.4 ms/step | Throughput: 22,607 tok/s | LR: 2.95e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 28000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 28100/50000 | CE: 1.4642 | Aux: 16.0043 | Speed: 1456.4 ms/step | Throughput: 22,500 tok/s | LR: 2.93e-04 | Peak VRAM: 7.61 GB
+Step 28200/50000 | CE: 1.3786 | Aux: 16.0090 | Speed: 1449.7 ms/step | Throughput: 22,603 tok/s | LR: 2.91e-04 | Peak VRAM: 7.61 GB
+Step 28300/50000 | CE: 1.3731 | Aux: 15.9997 | Speed: 1451.2 ms/step | Throughput: 22,580 tok/s | LR: 2.90e-04 | Peak VRAM: 7.61 GB
+Step 28400/50000 | CE: 1.3816 | Aux: 16.0199 | Speed: 1449.1 ms/step | Throughput: 22,612 tok/s | LR: 2.88e-04 | Peak VRAM: 7.61 GB
+Step 28500/50000 | CE: 1.4209 | Aux: 16.0113 | Speed: 1452.2 ms/step | Throughput: 22,564 tok/s | LR: 2.86e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 28500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 28600/50000 | CE: 1.3575 | Aux: 15.9959 | Speed: 1460.0 ms/step | Throughput: 22,443 tok/s | LR: 2.84e-04 | Peak VRAM: 7.61 GB
+Step 28700/50000 | CE: 1.3920 | Aux: 16.0079 | Speed: 1454.9 ms/step | Throughput: 22,522 tok/s | LR: 2.83e-04 | Peak VRAM: 7.61 GB
+Step 28800/50000 | CE: 1.5180 | Aux: 16.0001 | Speed: 1449.7 ms/step | Throughput: 22,604 tok/s | LR: 2.81e-04 | Peak VRAM: 7.61 GB
+Step 28900/50000 | CE: 1.4488 | Aux: 15.9906 | Speed: 1449.5 ms/step | Throughput: 22,606 tok/s | LR: 2.79e-04 | Peak VRAM: 7.61 GB
+Step 29000/50000 | CE: 1.4165 | Aux: 15.9999 | Speed: 1446.0 ms/step | Throughput: 22,661 tok/s | LR: 2.77e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 29000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 29100/50000 | CE: 1.4259 | Aux: 16.0109 | Speed: 1464.9 ms/step | Throughput: 22,369 tok/s | LR: 2.76e-04 | Peak VRAM: 7.61 GB
+Step 29200/50000 | CE: 1.3335 | Aux: 15.9952 | Speed: 1447.0 ms/step | Throughput: 22,646 tok/s | LR: 2.74e-04 | Peak VRAM: 7.61 GB
+Step 29300/50000 | CE: 1.4144 | Aux: 16.0014 | Speed: 1444.1 ms/step | Throughput: 22,690 tok/s | LR: 2.72e-04 | Peak VRAM: 7.61 GB
+Step 29400/50000 | CE: 1.4451 | Aux: 16.0087 | Speed: 1446.1 ms/step | Throughput: 22,660 tok/s | LR: 2.71e-04 | Peak VRAM: 7.61 GB
+Step 29500/50000 | CE: 1.3676 | Aux: 16.0028 | Speed: 1445.8 ms/step | Throughput: 22,665 tok/s | LR: 2.69e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 29500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 29600/50000 | CE: 1.3470 | Aux: 15.9861 | Speed: 1461.7 ms/step | Throughput: 22,418 tok/s | LR: 2.67e-04 | Peak VRAM: 7.61 GB
+Step 29700/50000 | CE: 1.4177 | Aux: 15.9907 | Speed: 1447.2 ms/step | Throughput: 22,643 tok/s | LR: 2.65e-04 | Peak VRAM: 7.61 GB
+Step 29800/50000 | CE: 1.4812 | Aux: 16.0019 | Speed: 1445.9 ms/step | Throughput: 22,662 tok/s | LR: 2.64e-04 | Peak VRAM: 7.61 GB
+Step 29900/50000 | CE: 1.4256 | Aux: 16.0211 | Speed: 1455.4 ms/step | Throughput: 22,514 tok/s | LR: 2.62e-04 | Peak VRAM: 7.61 GB
+Step 30000/50000 | CE: 1.4000 | Aux: 15.9864 | Speed: 1447.4 ms/step | Throughput: 22,638 tok/s | LR: 2.60e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 30000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 30100/50000 | CE: 1.3929 | Aux: 15.9913 | Speed: 1485.4 ms/step | Throughput: 22,060 tok/s | LR: 2.59e-04 | Peak VRAM: 7.61 GB
+Step 30200/50000 | CE: 1.3985 | Aux: 16.0054 | Speed: 1453.6 ms/step | Throughput: 22,543 tok/s | LR: 2.57e-04 | Peak VRAM: 7.61 GB
+Step 30300/50000 | CE: 1.3758 | Aux: 16.0112 | Speed: 1459.3 ms/step | Throughput: 22,454 tok/s | LR: 2.55e-04 | Peak VRAM: 7.61 GB
+Step 30400/50000 | CE: 1.3519 | Aux: 15.9944 | Speed: 1448.0 ms/step | Throughput: 22,630 tok/s | LR: 2.53e-04 | Peak VRAM: 7.61 GB
+Step 30500/50000 | CE: 1.3825 | Aux: 15.9967 | Speed: 1446.4 ms/step | Throughput: 22,655 tok/s | LR: 2.52e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 30500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 30600/50000 | CE: 1.4099 | Aux: 16.0007 | Speed: 1478.3 ms/step | Throughput: 22,165 tok/s | LR: 2.50e-04 | Peak VRAM: 7.61 GB
+Step 30700/50000 | CE: 1.4526 | Aux: 16.0069 | Speed: 1448.5 ms/step | Throughput: 22,623 tok/s | LR: 2.48e-04 | Peak VRAM: 7.61 GB
+Step 30800/50000 | CE: 1.4034 | Aux: 15.9975 | Speed: 1454.5 ms/step | Throughput: 22,529 tok/s | LR: 2.47e-04 | Peak VRAM: 7.61 GB
+Step 30900/50000 | CE: 1.3385 | Aux: 15.9911 | Speed: 1444.9 ms/step | Throughput: 22,679 tok/s | LR: 2.45e-04 | Peak VRAM: 7.61 GB
+Step 31000/50000 | CE: 1.4027 | Aux: 16.0072 | Speed: 1451.0 ms/step | Throughput: 22,583 tok/s | LR: 2.43e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 31000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 31100/50000 | CE: 1.3906 | Aux: 15.9964 | Speed: 1463.5 ms/step | Throughput: 22,391 tok/s | LR: 2.42e-04 | Peak VRAM: 7.61 GB
+Step 31200/50000 | CE: 1.3989 | Aux: 16.0007 | Speed: 1443.6 ms/step | Throughput: 22,698 tok/s | LR: 2.40e-04 | Peak VRAM: 7.61 GB
+Step 31300/50000 | CE: 1.3907 | Aux: 16.0022 | Speed: 1454.5 ms/step | Throughput: 22,529 tok/s | LR: 2.38e-04 | Peak VRAM: 7.61 GB
+Step 31400/50000 | CE: 1.3858 | Aux: 15.9926 | Speed: 1453.9 ms/step | Throughput: 22,538 tok/s | LR: 2.37e-04 | Peak VRAM: 7.61 GB
+Step 31500/50000 | CE: 1.4251 | Aux: 15.9970 | Speed: 1455.8 ms/step | Throughput: 22,509 tok/s | LR: 2.35e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 31500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 31600/50000 | CE: 1.3462 | Aux: 15.9936 | Speed: 1461.2 ms/step | Throughput: 22,425 tok/s | LR: 2.33e-04 | Peak VRAM: 7.61 GB
+Step 31700/50000 | CE: 1.3391 | Aux: 15.9972 | Speed: 1445.2 ms/step | Throughput: 22,674 tok/s | LR: 2.32e-04 | Peak VRAM: 7.61 GB
+Step 31800/50000 | CE: 1.3595 | Aux: 15.9937 | Speed: 1456.2 ms/step | Throughput: 22,503 tok/s | LR: 2.30e-04 | Peak VRAM: 7.61 GB
+Step 31900/50000 | CE: 1.3875 | Aux: 16.0045 | Speed: 1454.8 ms/step | Throughput: 22,525 tok/s | LR: 2.28e-04 | Peak VRAM: 7.61 GB
+Step 32000/50000 | CE: 1.3750 | Aux: 15.9970 | Speed: 1453.2 ms/step | Throughput: 22,549 tok/s | LR: 2.27e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 32000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 32100/50000 | CE: 1.3755 | Aux: 16.0183 | Speed: 1471.1 ms/step | Throughput: 22,274 tok/s | LR: 2.25e-04 | Peak VRAM: 7.61 GB
+Step 32200/50000 | CE: 1.3649 | Aux: 15.9886 | Speed: 1453.0 ms/step | Throughput: 22,552 tok/s | LR: 2.24e-04 | Peak VRAM: 7.61 GB
+Step 32300/50000 | CE: 1.3429 | Aux: 15.9826 | Speed: 1452.1 ms/step | Throughput: 22,567 tok/s | LR: 2.22e-04 | Peak VRAM: 7.61 GB
+Step 32400/50000 | CE: 1.4086 | Aux: 15.9958 | Speed: 1453.1 ms/step | Throughput: 22,551 tok/s | LR: 2.20e-04 | Peak VRAM: 7.61 GB
+Step 32500/50000 | CE: 1.3657 | Aux: 15.9916 | Speed: 1454.2 ms/step | Throughput: 22,534 tok/s | LR: 2.19e-04 | Peak VRAM: 7.61 GB
+--> Checkpoint saved at step 32500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+
+
+
+
+
+
+
+Device: cuda
+Checkpoint target: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Copying token file to local instance storage...
+Loaded token dataset: 462,302,769 tokens
+Loading checkpoint: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Checkpoint step: 32500
+Resuming at loop step: 32500
+Restored learning rate: 2.187301e-04
+torch.compile enabled successfully.
+Starting training loop from step 32500...
+W1108 23:48:23.221000 1249 torch/_inductor/utils.py:1806] [1/0_1] Not enough SMs to use max_autotune_gemm mode
+Step 32600/50000 | CE: 1.3784 | Aux: 16.0141 | Speed: 1473.4 ms/step | Throughput: 22,240 tok/s | LR: 2.17e-04 | Peak VRAM: 7.59 GB
+Step 32700/50000 | CE: 1.4664 | Aux: 16.0065 | Speed: 1267.7 ms/step | Throughput: 25,849 tok/s | LR: 2.16e-04 | Peak VRAM: 7.59 GB
+Step 32800/50000 | CE: 1.3976 | Aux: 16.0070 | Speed: 1269.1 ms/step | Throughput: 25,820 tok/s | LR: 2.14e-04 | Peak VRAM: 7.59 GB
+Step 32900/50000 | CE: 1.3804 | Aux: 16.0104 | Speed: 1267.4 ms/step | Throughput: 25,854 tok/s | LR: 2.12e-04 | Peak VRAM: 7.59 GB
+Step 33000/50000 | CE: 1.3983 | Aux: 15.9989 | Speed: 1266.7 ms/step | Throughput: 25,870 tok/s | LR: 2.11e-04 | Peak VRAM: 7.59 GB
+--> Checkpoint saved at step 33000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 33100/50000 | CE: 1.4339 | Aux: 15.9999 | Speed: 1312.4 ms/step | Throughput: 24,968 tok/s | LR: 2.09e-04 | Peak VRAM: 7.59 GB
+Step 33200/50000 | CE: 1.4059 | Aux: 15.9996 | Speed: 1267.5 ms/step | Throughput: 25,852 tok/s | LR: 2.08e-04 | Peak VRAM: 7.59 GB
+Step 33300/50000 | CE: 1.3528 | Aux: 16.0048 | Speed: 1271.1 ms/step | Throughput: 25,779 tok/s | LR: 2.06e-04 | Peak VRAM: 7.59 GB
+Step 33400/50000 | CE: 1.3487 | Aux: 15.9959 | Speed: 1267.5 ms/step | Throughput: 25,853 tok/s | LR: 2.04e-04 | Peak VRAM: 7.59 GB
+Step 33500/50000 | CE: 1.3847 | Aux: 15.9912 | Speed: 1265.0 ms/step | Throughput: 25,903 tok/s | LR: 2.03e-04 | Peak VRAM: 7.59 GB
+--> Checkpoint saved at step 33500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 33600/50000 | CE: 1.3862 | Aux: 16.0087 | Speed: 1289.6 ms/step | Throughput: 25,409 tok/s | LR: 2.01e-04 | Peak VRAM: 7.59 GB
+Step 33700/50000 | CE: 1.4161 | Aux: 15.9991 | Speed: 1267.1 ms/step | Throughput: 25,861 tok/s | LR: 2.00e-04 | Peak VRAM: 7.59 GB
+Step 33800/50000 | CE: 1.3273 | Aux: 15.9976 | Speed: 1269.4 ms/step | Throughput: 25,814 tok/s | LR: 1.98e-04 | Peak VRAM: 7.59 GB
+Step 33900/50000 | CE: 1.3977 | Aux: 16.0116 | Speed: 1266.9 ms/step | Throughput: 25,864 tok/s | LR: 1.97e-04 | Peak VRAM: 7.59 GB
+Step 34000/50000 | CE: 1.3014 | Aux: 16.0010 | Speed: 1267.0 ms/step | Throughput: 25,863 tok/s | LR: 1.95e-04 | Peak VRAM: 7.59 GB
+--> Checkpoint saved at step 34000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 34100/50000 | CE: 1.3714 | Aux: 16.0041 | Speed: 1299.3 ms/step | Throughput: 25,220 tok/s | LR: 1.94e-04 | Peak VRAM: 7.59 GB
+Step 34200/50000 | CE: 1.3439 | Aux: 16.0024 | Speed: 1270.3 ms/step | Throughput: 25,796 tok/s | LR: 1.92e-04 | Peak VRAM: 7.59 GB
+Step 34300/50000 | CE: 1.4037 | Aux: 15.9904 | Speed: 1267.8 ms/step | Throughput: 25,846 tok/s | LR: 1.91e-04 | Peak VRAM: 7.59 GB
+Step 34400/50000 | CE: 1.3511 | Aux: 16.0132 | Speed: 1268.0 ms/step | Throughput: 25,842 tok/s | LR: 1.89e-04 | Peak VRAM: 7.59 GB
+Step 34500/50000 | CE: 1.3512 | Aux: 16.0031 | Speed: 1271.1 ms/step | Throughput: 25,780 tok/s | LR: 1.88e-04 | Peak VRAM: 7.59 GB
+--> Checkpoint saved at step 34500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 34600/50000 | CE: 1.3317 | Aux: 15.9887 | Speed: 1318.3 ms/step | Throughput: 24,856 tok/s | LR: 1.86e-04 | Peak VRAM: 7.59 GB
+Step 34700/50000 | CE: 1.3889 | Aux: 16.0043 | Speed: 1269.1 ms/step | Throughput: 25,819 tok/s | LR: 1.85e-04 | Peak VRAM: 7.59 GB
+Step 34800/50000 | CE: 1.3500 | Aux: 15.9969 | Speed: 1270.1 ms/step | Throughput: 25,799 tok/s | LR: 1.83e-04 | Peak VRAM: 7.59 GB
+Step 34900/50000 | CE: 1.3161 | Aux: 16.0075 | Speed: 1268.6 ms/step | Throughput: 25,829 tok/s | LR: 1.82e-04 | Peak VRAM: 7.59 GB
+Step 35000/50000 | CE: 1.4162 | Aux: 16.0164 | Speed: 1287.1 ms/step | Throughput: 25,458 tok/s | LR: 1.80e-04 | Peak VRAM: 7.59 GB
+--> Checkpoint saved at step 35000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 35100/50000 | CE: 1.3789 | Aux: 16.0138 | Speed: 1312.1 ms/step | Throughput: 24,974 tok/s | LR: 1.79e-04 | Peak VRAM: 7.59 GB
+Step 35200/50000 | CE: 1.3702 | Aux: 15.9923 | Speed: 1268.2 ms/step | Throughput: 25,838 tok/s | LR: 1.77e-04 | Peak VRAM: 7.59 GB
+Step 35300/50000 | CE: 1.4286 | Aux: 15.9983 | Speed: 1267.8 ms/step | Throughput: 25,846 tok/s | LR: 1.76e-04 | Peak VRAM: 7.59 GB
+Step 35400/50000 | CE: 1.3909 | Aux: 16.0078 | Speed: 1268.9 ms/step | Throughput: 25,823 tok/s | LR: 1.74e-04 | Peak VRAM: 7.59 GB
+Step 35500/50000 | CE: 1.3728 | Aux: 16.0077 | Speed: 1269.9 ms/step | Throughput: 25,804 tok/s | LR: 1.73e-04 | Peak VRAM: 7.59 GB
+--> Checkpoint saved at step 35500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 35600/50000 | CE: 1.2964 | Aux: 16.0011 | Speed: 1292.4 ms/step | Throughput: 25,354 tok/s | LR: 1.71e-04 | Peak VRAM: 7.59 GB
+Step 35700/50000 | CE: 1.2967 | Aux: 16.0028 | Speed: 1270.3 ms/step | Throughput: 25,795 tok/s | LR: 1.70e-04 | Peak VRAM: 7.59 GB
+Step 35800/50000 | CE: 1.2895 | Aux: 15.9936 | Speed: 1267.9 ms/step | Throughput: 25,844 tok/s | LR: 1.69e-04 | Peak VRAM: 7.59 GB
+Step 35900/50000 | CE: 1.3778 | Aux: 15.9931 | Speed: 1269.2 ms/step | Throughput: 25,818 tok/s | LR: 1.67e-04 | Peak VRAM: 7.59 GB
+Step 36000/50000 | CE: 1.3890 | Aux: 15.9970 | Speed: 1268.0 ms/step | Throughput: 25,843 tok/s | LR: 1.66e-04 | Peak VRAM: 7.59 GB
+--> Checkpoint saved at step 36000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 36100/50000 | CE: 1.3609 | Aux: 15.9912 | Speed: 1306.7 ms/step | Throughput: 25,076 tok/s | LR: 1.64e-04 | Peak VRAM: 7.59 GB
+Step 36200/50000 | CE: 1.2719 | Aux: 15.9932 | Speed: 1267.6 ms/step | Throughput: 25,851 tok/s | LR: 1.63e-04 | Peak VRAM: 7.59 GB
+Step 36300/50000 | CE: 1.3168 | Aux: 15.9947 | Speed: 1267.1 ms/step | Throughput: 25,861 tok/s | LR: 1.62e-04 | Peak VRAM: 7.59 GB
+Step 36400/50000 | CE: 1.3568 | Aux: 16.0054 | Speed: 1265.7 ms/step | Throughput: 25,890 tok/s | LR: 1.60e-04 | Peak VRAM: 7.59 GB
+Step 36500/50000 | CE: 1.3459 | Aux: 16.0170 | Speed: 1266.5 ms/step | Throughput: 25,874 tok/s | LR: 1.59e-04 | Peak VRAM: 7.59 GB
+--> Checkpoint saved at step 36500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 36600/50000 | CE: 1.3643 | Aux: 15.9871 | Speed: 1307.9 ms/step | Throughput: 25,055 tok/s | LR: 1.58e-04 | Peak VRAM: 7.59 GB
+Step 36700/50000 | CE: 1.3103 | Aux: 15.9982 | Speed: 1266.6 ms/step | Throughput: 25,870 tok/s | LR: 1.56e-04 | Peak VRAM: 7.59 GB
+Step 36800/50000 | CE: 1.2914 | Aux: 16.0105 | Speed: 1267.7 ms/step | Throughput: 25,848 tok/s | LR: 1.55e-04 | Peak VRAM: 7.59 GB
+Step 36900/50000 | CE: 1.3568 | Aux: 16.0043 | Speed: 1266.2 ms/step | Throughput: 25,879 tok/s | LR: 1.53e-04 | Peak VRAM: 7.59 GB
+Step 37000/50000 | CE: 1.3292 | Aux: 16.0099 | Speed: 1266.7 ms/step | Throughput: 25,870 tok/s | LR: 1.52e-04 | Peak VRAM: 7.59 GB
+--> Checkpoint saved at step 37000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 37100/50000 | CE: 1.3243 | Aux: 15.9854 | Speed: 1316.8 ms/step | Throughput: 24,885 tok/s | LR: 1.51e-04 | Peak VRAM: 7.59 GB
+Step 37200/50000 | CE: 1.4397 | Aux: 16.0007 | Speed: 1268.8 ms/step | Throughput: 25,826 tok/s | LR: 1.50e-04 | Peak VRAM: 7.59 GB
+Step 37300/50000 | CE: 1.3968 | Aux: 15.9911 | Speed: 1298.0 ms/step | Throughput: 25,244 tok/s | LR: 1.48e-04 | Peak VRAM: 7.59 GB
+Step 37400/50000 | CE: 1.3715 | Aux: 15.9897 | Speed: 1275.9 ms/step | Throughput: 25,682 tok/s | LR: 1.47e-04 | Peak VRAM: 7.59 GB
+Step 37500/50000 | CE: 1.3161 | Aux: 16.0174 | Speed: 1268.9 ms/step | Throughput: 25,825 tok/s | LR: 1.46e-04 | Peak VRAM: 7.59 GB
+--> Checkpoint saved at step 37500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 37600/50000 | CE: 1.3033 | Aux: 16.0016 | Speed: 1334.5 ms/step | Throughput: 24,554 tok/s | LR: 1.44e-04 | Peak VRAM: 7.59 GB
+Step 37700/50000 | CE: 1.3488 | Aux: 15.9883 | Speed: 1274.5 ms/step | Throughput: 25,711 tok/s | LR: 1.43e-04 | Peak VRAM: 7.59 GB
+Step 37800/50000 | CE: 1.2692 | Aux: 16.0108 | Speed: 1270.6 ms/step | Throughput: 25,789 tok/s | LR: 1.42e-04 | Peak VRAM: 7.59 GB
+Step 37900/50000 | CE: 1.3405 | Aux: 16.0025 | Speed: 1266.5 ms/step | Throughput: 25,873 tok/s | LR: 1.40e-04 | Peak VRAM: 7.59 GB
+Step 38000/50000 | CE: 1.3616 | Aux: 15.9914 | Speed: 1264.3 ms/step | Throughput: 25,918 tok/s | LR: 1.39e-04 | Peak VRAM: 7.59 GB
+--> Checkpoint saved at step 38000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 38100/50000 | CE: 1.3295 | Aux: 15.9947 | Speed: 1296.0 ms/step | Throughput: 25,283 tok/s | LR: 1.38e-04 | Peak VRAM: 7.59 GB
+
+
+
+
+
+
+
+Device: cuda
+Checkpoint target: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Copying token file to local instance storage...
+Loaded token dataset: 462,302,769 tokens
+Loading checkpoint: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Checkpoint step: 38000
+Resuming at loop step: 38000
+Restored learning rate: 1.392437e-04
+torch.compile enabled successfully.
+Starting training loop from step 38000...
+W1110 12:35:18.666000 526 torch/_inductor/utils.py:1806] [1/0_1] Not enough SMs to use max_autotune_gemm mode
+Step 38100/50000 | CE: 1.3295 | Aux: 15.9942 | Speed: 1531.4 ms/step | Throughput: 21,397 tok/s | LR: 1.38e-04 | Peak VRAM: 7.59 GB
+Step 38200/50000 | CE: 1.2886 | Aux: 16.0039 | Speed: 1412.0 ms/step | Throughput: 23,207 tok/s | LR: 1.37e-04 | Peak VRAM: 7.59 GB
+Step 38300/50000 | CE: 1.3175 | Aux: 16.0003 | Speed: 1416.1 ms/step | Throughput: 23,140 tok/s | LR: 1.36e-04 | Peak VRAM: 7.59 GB
+Step 38400/50000 | CE: 1.2837 | Aux: 16.0153 | Speed: 1420.3 ms/step | Throughput: 23,071 tok/s | LR: 1.34e-04 | Peak VRAM: 7.59 GB
+Step 38500/50000 | CE: 1.3023 | Aux: 15.9831 | Speed: 1417.6 ms/step | Throughput: 23,115 tok/s | LR: 1.33e-04 | Peak VRAM: 7.59 GB
+--> Checkpoint saved at step 38500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 38600/50000 | CE: 1.2485 | Aux: 16.0068 | Speed: 1431.0 ms/step | Throughput: 22,898 tok/s | LR: 1.32e-04 | Peak VRAM: 7.59 GB
+Step 38700/50000 | CE: 1.3903 | Aux: 16.0063 | Speed: 1419.1 ms/step | Throughput: 23,090 tok/s | LR: 1.31e-04 | Peak VRAM: 7.59 GB
+Step 38800/50000 | CE: 1.2984 | Aux: 16.0027 | Speed: 1418.7 ms/step | Throughput: 23,098 tok/s | LR: 1.30e-04 | Peak VRAM: 7.59 GB
+Step 38900/50000 | CE: 1.3385 | Aux: 16.0022 | Speed: 1419.6 ms/step | Throughput: 23,082 tok/s | LR: 1.28e-04 | Peak VRAM: 7.60 GB
+Step 39000/50000 | CE: 1.2888 | Aux: 15.9977 | Speed: 1417.1 ms/step | Throughput: 23,123 tok/s | LR: 1.27e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 39000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 39100/50000 | CE: 1.3713 | Aux: 16.0024 | Speed: 1429.0 ms/step | Throughput: 22,931 tok/s | LR: 1.26e-04 | Peak VRAM: 7.60 GB
+Step 39200/50000 | CE: 1.3046 | Aux: 15.9952 | Speed: 1421.6 ms/step | Throughput: 23,049 tok/s | LR: 1.25e-04 | Peak VRAM: 7.60 GB
+Step 39300/50000 | CE: 1.3300 | Aux: 15.9859 | Speed: 1422.9 ms/step | Throughput: 23,029 tok/s | LR: 1.24e-04 | Peak VRAM: 7.60 GB
+Step 39400/50000 | CE: 1.3540 | Aux: 15.9997 | Speed: 1419.8 ms/step | Throughput: 23,080 tok/s | LR: 1.23e-04 | Peak VRAM: 7.60 GB
+Step 39500/50000 | CE: 1.4346 | Aux: 15.9934 | Speed: 1423.3 ms/step | Throughput: 23,023 tok/s | LR: 1.21e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 39500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 39600/50000 | CE: 1.3387 | Aux: 15.9983 | Speed: 1439.1 ms/step | Throughput: 22,770 tok/s | LR: 1.20e-04 | Peak VRAM: 7.60 GB
+Step 39700/50000 | CE: 1.3773 | Aux: 16.0044 | Speed: 1419.8 ms/step | Throughput: 23,080 tok/s | LR: 1.19e-04 | Peak VRAM: 7.60 GB
+Step 39800/50000 | CE: 1.2875 | Aux: 16.0051 | Speed: 1423.0 ms/step | Throughput: 23,028 tok/s | LR: 1.18e-04 | Peak VRAM: 7.60 GB
+Step 39900/50000 | CE: 1.3506 | Aux: 16.0078 | Speed: 1422.5 ms/step | Throughput: 23,035 tok/s | LR: 1.17e-04 | Peak VRAM: 7.60 GB
+Step 40000/50000 | CE: 1.3215 | Aux: 16.0079 | Speed: 1422.4 ms/step | Throughput: 23,037 tok/s | LR: 1.16e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 40000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 40100/50000 | CE: 1.3473 | Aux: 16.0000 | Speed: 1452.9 ms/step | Throughput: 22,554 tok/s | LR: 1.15e-04 | Peak VRAM: 7.60 GB
+Step 40200/50000 | CE: 1.3437 | Aux: 16.0136 | Speed: 1424.6 ms/step | Throughput: 23,002 tok/s | LR: 1.14e-04 | Peak VRAM: 7.60 GB
+Step 40300/50000 | CE: 1.2560 | Aux: 15.9863 | Speed: 1427.2 ms/step | Throughput: 22,960 tok/s | LR: 1.13e-04 | Peak VRAM: 7.60 GB
+Step 40400/50000 | CE: 1.2453 | Aux: 15.9962 | Speed: 1426.4 ms/step | Throughput: 22,972 tok/s | LR: 1.12e-04 | Peak VRAM: 7.60 GB
+Step 40500/50000 | CE: 1.3286 | Aux: 16.0016 | Speed: 1424.7 ms/step | Throughput: 23,000 tok/s | LR: 1.11e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 40500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 40600/50000 | CE: 1.2735 | Aux: 16.0018 | Speed: 1458.5 ms/step | Throughput: 22,467 tok/s | LR: 1.10e-04 | Peak VRAM: 7.60 GB
+Step 40700/50000 | CE: 1.3785 | Aux: 16.0115 | Speed: 1428.7 ms/step | Throughput: 22,936 tok/s | LR: 1.09e-04 | Peak VRAM: 7.60 GB
+Step 40800/50000 | CE: 1.3861 | Aux: 15.9918 | Speed: 1424.4 ms/step | Throughput: 23,004 tok/s | LR: 1.08e-04 | Peak VRAM: 7.60 GB
+Step 40900/50000 | CE: 1.3758 | Aux: 16.0001 | Speed: 1423.5 ms/step | Throughput: 23,020 tok/s | LR: 1.07e-04 | Peak VRAM: 7.60 GB
+Step 41000/50000 | CE: 1.3381 | Aux: 16.0057 | Speed: 1424.5 ms/step | Throughput: 23,003 tok/s | LR: 1.06e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 41000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 41100/50000 | CE: 1.3266 | Aux: 15.9946 | Speed: 1439.2 ms/step | Throughput: 22,769 tok/s | LR: 1.05e-04 | Peak VRAM: 7.60 GB
+Step 41200/50000 | CE: 1.2412 | Aux: 16.0011 | Speed: 1423.0 ms/step | Throughput: 23,027 tok/s | LR: 1.04e-04 | Peak VRAM: 7.60 GB
+Step 41300/50000 | CE: 1.2539 | Aux: 15.9853 | Speed: 1415.4 ms/step | Throughput: 23,150 tok/s | LR: 1.03e-04 | Peak VRAM: 7.60 GB
+Step 41400/50000 | CE: 1.3859 | Aux: 16.0082 | Speed: 1424.0 ms/step | Throughput: 23,011 tok/s | LR: 1.02e-04 | Peak VRAM: 7.60 GB
+Step 41500/50000 | CE: 1.2686 | Aux: 15.9965 | Speed: 1422.7 ms/step | Throughput: 23,033 tok/s | LR: 1.01e-04 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 41500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 41600/50000 | CE: 1.2662 | Aux: 16.0205 | Speed: 1432.3 ms/step | Throughput: 22,878 tok/s | LR: 9.99e-05 | Peak VRAM: 7.60 GB
+Step 41700/50000 | CE: 1.2733 | Aux: 15.9996 | Speed: 1417.1 ms/step | Throughput: 23,123 tok/s | LR: 9.90e-05 | Peak VRAM: 7.60 GB
+Step 41800/50000 | CE: 1.2806 | Aux: 16.0160 | Speed: 1422.9 ms/step | Throughput: 23,030 tok/s | LR: 9.81e-05 | Peak VRAM: 7.60 GB
+Step 41900/50000 | CE: 1.3405 | Aux: 15.9936 | Speed: 1420.6 ms/step | Throughput: 23,066 tok/s | LR: 9.72e-05 | Peak VRAM: 7.60 GB
+Step 42000/50000 | CE: 1.2854 | Aux: 15.9866 | Speed: 1418.1 ms/step | Throughput: 23,107 tok/s | LR: 9.63e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 42000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 42100/50000 | CE: 1.2995 | Aux: 16.0070 | Speed: 1441.0 ms/step | Throughput: 22,739 tok/s | LR: 9.54e-05 | Peak VRAM: 7.60 GB
+Step 42200/50000 | CE: 1.4153 | Aux: 16.0055 | Speed: 1415.1 ms/step | Throughput: 23,156 tok/s | LR: 9.45e-05 | Peak VRAM: 7.60 GB
+Step 42300/50000 | CE: 1.2502 | Aux: 15.9923 | Speed: 1415.5 ms/step | Throughput: 23,149 tok/s | LR: 9.37e-05 | Peak VRAM: 7.60 GB
+Step 42400/50000 | CE: 1.3219 | Aux: 15.9933 | Speed: 1415.8 ms/step | Throughput: 23,144 tok/s | LR: 9.28e-05 | Peak VRAM: 7.60 GB
+Step 42500/50000 | CE: 1.2903 | Aux: 15.9973 | Speed: 1416.1 ms/step | Throughput: 23,140 tok/s | LR: 9.20e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 42500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 42600/50000 | CE: 1.3449 | Aux: 15.9997 | Speed: 1440.6 ms/step | Throughput: 22,746 tok/s | LR: 9.12e-05 | Peak VRAM: 7.60 GB
+Step 42700/50000 | CE: 1.4206 | Aux: 15.9934 | Speed: 1417.3 ms/step | Throughput: 23,119 tok/s | LR: 9.03e-05 | Peak VRAM: 7.60 GB
+
+
+
+
+
+
+Device: cuda
+Checkpoint target: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Copying token file to local instance storage...
+Loaded token dataset: 462,302,769 tokens
+Loading checkpoint: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Checkpoint step: 42500
+Resuming at loop step: 42500
+Restored learning rate: 9.199798e-05
+torch.compile enabled successfully.
+Starting training loop from step 42500...
+W1111 13:01:32.182000 518 torch/_inductor/utils.py:1806] [1/0_1] Not enough SMs to use max_autotune_gemm mode
+Step 42600/50000 | CE: 1.3449 | Aux: 16.0001 | Speed: 1558.1 ms/step | Throughput: 21,030 tok/s | LR: 9.12e-05 | Peak VRAM: 7.60 GB
+Step 42700/50000 | CE: 1.4206 | Aux: 15.9934 | Speed: 1392.7 ms/step | Throughput: 23,529 tok/s | LR: 9.03e-05 | Peak VRAM: 7.60 GB
+Step 42800/50000 | CE: 1.3401 | Aux: 16.0024 | Speed: 1397.1 ms/step | Throughput: 23,455 tok/s | LR: 8.95e-05 | Peak VRAM: 7.60 GB
+Step 42900/50000 | CE: 1.3043 | Aux: 16.0074 | Speed: 1398.2 ms/step | Throughput: 23,436 tok/s | LR: 8.87e-05 | Peak VRAM: 7.60 GB
+Step 43000/50000 | CE: 1.3084 | Aux: 15.9888 | Speed: 1395.8 ms/step | Throughput: 23,476 tok/s | LR: 8.80e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 43000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 43100/50000 | CE: 1.3396 | Aux: 16.0133 | Speed: 1395.8 ms/step | Throughput: 23,475 tok/s | LR: 8.72e-05 | Peak VRAM: 7.60 GB
+Step 43200/50000 | CE: 1.2830 | Aux: 15.9918 | Speed: 1396.2 ms/step | Throughput: 23,469 tok/s | LR: 8.64e-05 | Peak VRAM: 7.60 GB
+Step 43300/50000 | CE: 1.3918 | Aux: 15.9963 | Speed: 1396.6 ms/step | Throughput: 23,462 tok/s | LR: 8.57e-05 | Peak VRAM: 7.60 GB
+Step 43400/50000 | CE: 1.3370 | Aux: 15.9998 | Speed: 1399.5 ms/step | Throughput: 23,413 tok/s | LR: 8.49e-05 | Peak VRAM: 7.60 GB
+Step 43500/50000 | CE: 1.4082 | Aux: 16.0070 | Speed: 1398.5 ms/step | Throughput: 23,431 tok/s | LR: 8.42e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 43500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 43600/50000 | CE: 1.3041 | Aux: 16.0040 | Speed: 1404.1 ms/step | Throughput: 23,337 tok/s | LR: 8.35e-05 | Peak VRAM: 7.60 GB
+Step 43700/50000 | CE: 1.2994 | Aux: 15.9978 | Speed: 1393.7 ms/step | Throughput: 23,512 tok/s | LR: 8.27e-05 | Peak VRAM: 7.60 GB
+Step 43800/50000 | CE: 1.3358 | Aux: 15.9968 | Speed: 1392.5 ms/step | Throughput: 23,531 tok/s | LR: 8.20e-05 | Peak VRAM: 7.60 GB
+Step 43900/50000 | CE: 1.3787 | Aux: 15.9954 | Speed: 1386.3 ms/step | Throughput: 23,636 tok/s | LR: 8.13e-05 | Peak VRAM: 7.60 GB
+Step 44000/50000 | CE: 1.3023 | Aux: 15.9978 | Speed: 1393.8 ms/step | Throughput: 23,509 tok/s | LR: 8.07e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 44000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 44100/50000 | CE: 1.3159 | Aux: 15.9998 | Speed: 1403.0 ms/step | Throughput: 23,356 tok/s | LR: 8.00e-05 | Peak VRAM: 7.60 GB
+Step 44200/50000 | CE: 1.3061 | Aux: 16.0009 | Speed: 1390.7 ms/step | Throughput: 23,562 tok/s | LR: 7.93e-05 | Peak VRAM: 7.60 GB
+Step 44300/50000 | CE: 1.3911 | Aux: 15.9948 | Speed: 1396.7 ms/step | Throughput: 23,461 tok/s | LR: 7.87e-05 | Peak VRAM: 7.60 GB
+Step 44400/50000 | CE: 1.3217 | Aux: 16.0024 | Speed: 1389.4 ms/step | Throughput: 23,585 tok/s | LR: 7.80e-05 | Peak VRAM: 7.60 GB
+Step 44500/50000 | CE: 1.3193 | Aux: 16.0017 | Speed: 1394.1 ms/step | Throughput: 23,505 tok/s | LR: 7.74e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 44500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 44600/50000 | CE: 1.3190 | Aux: 16.0001 | Speed: 1403.8 ms/step | Throughput: 23,342 tok/s | LR: 7.68e-05 | Peak VRAM: 7.60 GB
+Step 44700/50000 | CE: 1.3226 | Aux: 16.0046 | Speed: 1398.8 ms/step | Throughput: 23,425 tok/s | LR: 7.62e-05 | Peak VRAM: 7.60 GB
+Step 44800/50000 | CE: 1.3623 | Aux: 15.9986 | Speed: 1388.4 ms/step | Throughput: 23,601 tok/s | LR: 7.56e-05 | Peak VRAM: 7.60 GB
+Step 44900/50000 | CE: 1.3010 | Aux: 16.0023 | Speed: 1391.9 ms/step | Throughput: 23,542 tok/s | LR: 7.50e-05 | Peak VRAM: 7.60 GB
+Step 45000/50000 | CE: 1.2583 | Aux: 16.0072 | Speed: 1393.3 ms/step | Throughput: 23,518 tok/s | LR: 7.44e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 45000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 45100/50000 | CE: 1.3594 | Aux: 15.9989 | Speed: 1406.2 ms/step | Throughput: 23,302 tok/s | LR: 7.38e-05 | Peak VRAM: 7.60 GB
+Step 45200/50000 | CE: 1.3209 | Aux: 16.0015 | Speed: 1397.3 ms/step | Throughput: 23,451 tok/s | LR: 7.33e-05 | Peak VRAM: 7.60 GB
+Step 45300/50000 | CE: 1.3395 | Aux: 16.0182 | Speed: 1389.2 ms/step | Throughput: 23,587 tok/s | LR: 7.28e-05 | Peak VRAM: 7.60 GB
+Step 45400/50000 | CE: 1.2860 | Aux: 15.9983 | Speed: 1389.8 ms/step | Throughput: 23,578 tok/s | LR: 7.22e-05 | Peak VRAM: 7.60 GB
+Step 45500/50000 | CE: 1.2405 | Aux: 16.0096 | Speed: 1389.0 ms/step | Throughput: 23,591 tok/s | LR: 7.17e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 45500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 45600/50000 | CE: 1.2759 | Aux: 16.0008 | Speed: 1416.4 ms/step | Throughput: 23,135 tok/s | LR: 7.12e-05 | Peak VRAM: 7.60 GB
+Step 45700/50000 | CE: 1.3218 | Aux: 15.9995 | Speed: 1390.2 ms/step | Throughput: 23,570 tok/s | LR: 7.07e-05 | Peak VRAM: 7.60 GB
+Step 45800/50000 | CE: 1.3648 | Aux: 15.9949 | Speed: 1388.5 ms/step | Throughput: 23,599 tok/s | LR: 7.02e-05 | Peak VRAM: 7.60 GB
+Step 45900/50000 | CE: 1.3275 | Aux: 15.9908 | Speed: 1395.7 ms/step | Throughput: 23,478 tok/s | LR: 6.97e-05 | Peak VRAM: 7.60 GB
+Step 46000/50000 | CE: 1.2898 | Aux: 15.9980 | Speed: 1396.2 ms/step | Throughput: 23,470 tok/s | LR: 6.93e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 46000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 46100/50000 | CE: 1.2464 | Aux: 16.0054 | Speed: 1423.7 ms/step | Throughput: 23,015 tok/s | LR: 6.88e-05 | Peak VRAM: 7.60 GB
+Step 46200/50000 | CE: 1.2591 | Aux: 15.9958 | Speed: 1391.1 ms/step | Throughput: 23,556 tok/s | LR: 6.84e-05 | Peak VRAM: 7.60 GB
+Step 46300/50000 | CE: 1.3214 | Aux: 15.9958 | Speed: 1395.1 ms/step | Throughput: 23,489 tok/s | LR: 6.79e-05 | Peak VRAM: 7.60 GB
+Step 46400/50000 | CE: 1.3047 | Aux: 16.0076 | Speed: 1391.1 ms/step | Throughput: 23,556 tok/s | LR: 6.75e-05 | Peak VRAM: 7.60 GB
+Step 46500/50000 | CE: 1.3122 | Aux: 16.0030 | Speed: 1389.3 ms/step | Throughput: 23,586 tok/s | LR: 6.71e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 46500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 46600/50000 | CE: 1.2418 | Aux: 15.9895 | Speed: 1413.2 ms/step | Throughput: 23,186 tok/s | LR: 6.67e-05 | Peak VRAM: 7.60 GB
+Step 46700/50000 | CE: 1.2506 | Aux: 15.9976 | Speed: 1399.9 ms/step | Throughput: 23,408 tok/s | LR: 6.63e-05 | Peak VRAM: 7.60 GB
+Step 46800/50000 | CE: 1.2176 | Aux: 15.9971 | Speed: 1399.6 ms/step | Throughput: 23,413 tok/s | LR: 6.60e-05 | Peak VRAM: 7.60 GB
+Step 46900/50000 | CE: 1.3952 | Aux: 16.0044 | Speed: 1392.4 ms/step | Throughput: 23,534 tok/s | LR: 6.56e-05 | Peak VRAM: 7.60 GB
+Step 47000/50000 | CE: 1.2665 | Aux: 16.0014 | Speed: 1394.7 ms/step | Throughput: 23,495 tok/s | LR: 6.52e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 47000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 47100/50000 | CE: 1.2847 | Aux: 15.9976 | Speed: 1410.3 ms/step | Throughput: 23,235 tok/s | LR: 6.49e-05 | Peak VRAM: 7.60 GB
+Step 47200/50000 | CE: 1.2914 | Aux: 16.0020 | Speed: 1390.8 ms/step | Throughput: 23,560 tok/s | LR: 6.46e-05 | Peak VRAM: 7.60 GB
+Step 47300/50000 | CE: 1.2982 | Aux: 15.9999 | Speed: 1388.8 ms/step | Throughput: 23,594 tok/s | LR: 6.43e-05 | Peak VRAM: 7.60 GB
+
+
+
+
+
+Device: cuda
+Checkpoint target: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Copying token file to local instance storage...
+Loaded token dataset: 462,302,769 tokens
+Loading checkpoint: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Checkpoint step: 47000
+Resuming at loop step: 47000
+Restored learning rate: 6.524328e-05
+torch.compile enabled successfully.
+Starting training loop from step 47000...
+W1113 17:47:48.641000 728 torch/_inductor/utils.py:1806] [1/0_1] Not enough SMs to use max_autotune_gemm mode
+Step 47100/50000 | CE: 1.2847 | Aux: 15.9975 | Speed: 1448.8 ms/step | Throughput: 22,618 tok/s | LR: 6.49e-05 | Peak VRAM: 7.59 GB
+Step 47200/50000 | CE: 1.2914 | Aux: 16.0020 | Speed: 1266.2 ms/step | Throughput: 25,878 tok/s | LR: 6.46e-05 | Peak VRAM: 7.59 GB
+Step 47300/50000 | CE: 1.2982 | Aux: 15.9995 | Speed: 1266.3 ms/step | Throughput: 25,877 tok/s | LR: 6.43e-05 | Peak VRAM: 7.59 GB
+Step 47400/50000 | CE: 1.2668 | Aux: 16.0080 | Speed: 1265.6 ms/step | Throughput: 25,892 tok/s | LR: 6.40e-05 | Peak VRAM: 7.59 GB
+Step 47500/50000 | CE: 1.2700 | Aux: 16.0053 | Speed: 1263.7 ms/step | Throughput: 25,930 tok/s | LR: 6.37e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 47500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 47600/50000 | CE: 1.2496 | Aux: 15.9973 | Speed: 1308.6 ms/step | Throughput: 25,041 tok/s | LR: 6.34e-05 | Peak VRAM: 7.60 GB
+Step 47700/50000 | CE: 1.3402 | Aux: 16.0026 | Speed: 1265.7 ms/step | Throughput: 25,889 tok/s | LR: 6.31e-05 | Peak VRAM: 7.60 GB
+Step 47800/50000 | CE: 1.3116 | Aux: 16.0030 | Speed: 1265.0 ms/step | Throughput: 25,904 tok/s | LR: 6.28e-05 | Peak VRAM: 7.60 GB
+Step 47900/50000 | CE: 1.2666 | Aux: 15.9913 | Speed: 1267.1 ms/step | Throughput: 25,861 tok/s | LR: 6.26e-05 | Peak VRAM: 7.60 GB
+Step 48000/50000 | CE: 1.2888 | Aux: 16.0083 | Speed: 1265.4 ms/step | Throughput: 25,896 tok/s | LR: 6.24e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 48000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 48100/50000 | CE: 1.2588 | Aux: 15.9907 | Speed: 1283.5 ms/step | Throughput: 25,531 tok/s | LR: 6.21e-05 | Peak VRAM: 7.60 GB
+Step 48200/50000 | CE: 1.2671 | Aux: 15.9952 | Speed: 1260.5 ms/step | Throughput: 25,997 tok/s | LR: 6.19e-05 | Peak VRAM: 7.60 GB
+Step 48300/50000 | CE: 1.2359 | Aux: 16.0092 | Speed: 1260.3 ms/step | Throughput: 26,000 tok/s | LR: 6.17e-05 | Peak VRAM: 7.60 GB
+Step 48400/50000 | CE: 1.2510 | Aux: 15.9935 | Speed: 1260.9 ms/step | Throughput: 25,989 tok/s | LR: 6.15e-05 | Peak VRAM: 7.60 GB
+Step 48500/50000 | CE: 1.3143 | Aux: 15.9947 | Speed: 1259.3 ms/step | Throughput: 26,021 tok/s | LR: 6.13e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 48500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 48600/50000 | CE: 1.2137 | Aux: 16.0023 | Speed: 1292.7 ms/step | Throughput: 25,349 tok/s | LR: 6.12e-05 | Peak VRAM: 7.60 GB
+Step 48700/50000 | CE: 1.3487 | Aux: 15.9996 | Speed: 1268.3 ms/step | Throughput: 25,836 tok/s | LR: 6.10e-05 | Peak VRAM: 7.60 GB
+Step 48800/50000 | CE: 1.3354 | Aux: 16.0094 | Speed: 1268.1 ms/step | Throughput: 25,840 tok/s | LR: 6.09e-05 | Peak VRAM: 7.60 GB
+Step 48900/50000 | CE: 1.2976 | Aux: 16.0094 | Speed: 1264.8 ms/step | Throughput: 25,907 tok/s | LR: 6.07e-05 | Peak VRAM: 7.60 GB
+Step 49000/50000 | CE: 1.2515 | Aux: 15.9916 | Speed: 1263.1 ms/step | Throughput: 25,943 tok/s | LR: 6.06e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 49000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 49100/50000 | CE: 1.3055 | Aux: 15.9998 | Speed: 1328.3 ms/step | Throughput: 24,669 tok/s | LR: 6.05e-05 | Peak VRAM: 7.60 GB
+Step 49200/50000 | CE: 1.2943 | Aux: 15.9945 | Speed: 1268.8 ms/step | Throughput: 25,827 tok/s | LR: 6.04e-05 | Peak VRAM: 7.60 GB
+Step 49300/50000 | CE: 1.2985 | Aux: 15.9928 | Speed: 1265.5 ms/step | Throughput: 25,894 tok/s | LR: 6.03e-05 | Peak VRAM: 7.60 GB
+Step 49400/50000 | CE: 1.3348 | Aux: 16.0089 | Speed: 1262.3 ms/step | Throughput: 25,959 tok/s | LR: 6.02e-05 | Peak VRAM: 7.60 GB
+Step 49500/50000 | CE: 1.3869 | Aux: 16.0032 | Speed: 1266.2 ms/step | Throughput: 25,880 tok/s | LR: 6.02e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 49500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Step 49600/50000 | CE: 1.2598 | Aux: 16.0052 | Speed: 1350.2 ms/step | Throughput: 24,269 tok/s | LR: 6.01e-05 | Peak VRAM: 7.60 GB
+Step 49700/50000 | CE: 1.3642 | Aux: 15.9978 | Speed: 1267.2 ms/step | Throughput: 25,859 tok/s | LR: 6.01e-05 | Peak VRAM: 7.60 GB
+Step 49800/50000 | CE: 1.3220 | Aux: 16.0138 | Speed: 1263.1 ms/step | Throughput: 25,942 tok/s | LR: 6.00e-05 | Peak VRAM: 7.60 GB
+Step 49900/50000 | CE: 1.3095 | Aux: 16.0079 | Speed: 1260.9 ms/step | Throughput: 25,988 tok/s | LR: 6.00e-05 | Peak VRAM: 7.60 GB
+Step 50000/50000 | CE: 1.3583 | Aux: 16.0058 | Speed: 1262.7 ms/step | Throughput: 25,950 tok/s | LR: 6.00e-05 | Peak VRAM: 7.60 GB
+--> Checkpoint saved at step 50000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v6/latest.ckpt
+Training finished.
+

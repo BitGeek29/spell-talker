@@ -1,0 +1,618 @@
+Device: cuda
+Checkpoint: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Copying token file to local storage...
+Loaded token dataset: 462,302,769 tokens
+Loading checkpoint: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Checkpoint step: 500
+Resuming at loop step: 500
+Restored learning rate: 1.500000e-04
+torch.compile enabled.
+W1027 01:26:08.008000 2232 torch/_inductor/utils.py:1731] [0/0] Not enough SMs to use max_autotune_gemm mode
+Step 600/50000 | Loss: 5.8852 | LR: 1.800000e-04 | Scale: 65536.0
+Step 700/50000 | Loss: 5.8933 | LR: 2.100000e-04 | Scale: 65536.0
+Step 800/50000 | Loss: 5.6028 | LR: 2.400000e-04 | Scale: 65536.0
+Step 900/50000 | Loss: 5.3995 | LR: 2.700000e-04 | Scale: 65536.0
+Step 1000/50000 | Loss: 4.8713 | LR: 3.000000e-04 | Scale: 65536.0
+Checkpoint saved at step 1000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 1100/50000 | Loss: 4.6820 | LR: 3.300000e-04 | Scale: 65536.0
+Step 1200/50000 | Loss: 4.5861 | LR: 3.600000e-04 | Scale: 65536.0
+Step 1300/50000 | Loss: 4.5770 | LR: 3.900000e-04 | Scale: 65536.0
+Step 1400/50000 | Loss: 4.5065 | LR: 4.200000e-04 | Scale: 65536.0
+Step 1500/50000 | Loss: 4.4330 | LR: 4.500000e-04 | Scale: 65536.0
+Checkpoint saved at step 1500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 1600/50000 | Loss: 4.4884 | LR: 4.800000e-04 | Scale: 65536.0
+Step 1700/50000 | Loss: 4.2560 | LR: 5.100000e-04 | Scale: 65536.0
+Step 1800/50000 | Loss: 4.2828 | LR: 5.400000e-04 | Scale: 65536.0
+Step 1900/50000 | Loss: 4.2146 | LR: 5.700000e-04 | Scale: 65536.0
+Step 2000/50000 | Loss: 4.2283 | LR: 6.000000e-04 | Scale: 131072.0
+Checkpoint saved at step 2000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 2100/50000 | Loss: 4.1325 | LR: 5.999942e-04 | Scale: 131072.0
+Step 2200/50000 | Loss: 4.0733 | LR: 5.999769e-04 | Scale: 131072.0
+Step 2300/50000 | Loss: 3.8800 | LR: 5.999480e-04 | Scale: 131072.0
+Step 2400/50000 | Loss: 4.0270 | LR: 5.999075e-04 | Scale: 131072.0
+Step 2500/50000 | Loss: 3.9084 | LR: 5.998554e-04 | Scale: 131072.0
+Checkpoint saved at step 2500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 2600/50000 | Loss: 3.8967 | LR: 5.997918e-04 | Scale: 131072.0
+Step 2700/50000 | Loss: 3.8335 | LR: 5.997167e-04 | Scale: 131072.0
+Step 2800/50000 | Loss: 3.7709 | LR: 5.996300e-04 | Scale: 131072.0
+Step 2900/50000 | Loss: 3.6365 | LR: 5.995317e-04 | Scale: 131072.0
+Step 3000/50000 | Loss: 3.7249 | LR: 5.994219e-04 | Scale: 131072.0
+Checkpoint saved at step 3000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 3100/50000 | Loss: 3.6618 | LR: 5.993006e-04 | Scale: 131072.0
+Step 3200/50000 | Loss: 3.5953 | LR: 5.991677e-04 | Scale: 131072.0
+Step 3300/50000 | Loss: 3.5639 | LR: 5.990233e-04 | Scale: 131072.0
+Step 3400/50000 | Loss: 3.6061 | LR: 5.988673e-04 | Scale: 131072.0
+Step 3500/50000 | Loss: 3.3695 | LR: 5.986999e-04 | Scale: 131072.0
+Checkpoint saved at step 3500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 3600/50000 | Loss: 3.5035 | LR: 5.985209e-04 | Scale: 131072.0
+Step 3700/50000 | Loss: 3.4428 | LR: 5.983304e-04 | Scale: 131072.0
+Step 3800/50000 | Loss: 3.3573 | LR: 5.981285e-04 | Scale: 131072.0
+Step 3900/50000 | Loss: 3.4805 | LR: 5.979150e-04 | Scale: 131072.0
+Step 4000/50000 | Loss: 3.2475 | LR: 5.976901e-04 | Scale: 262144.0
+Checkpoint saved at step 4000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 4100/50000 | Loss: 3.2418 | LR: 5.974537e-04 | Scale: 262144.0
+Step 4200/50000 | Loss: 3.2969 | LR: 5.972059e-04 | Scale: 262144.0
+Step 4300/50000 | Loss: 3.2224 | LR: 5.969466e-04 | Scale: 262144.0
+Step 4400/50000 | Loss: 3.2966 | LR: 5.966759e-04 | Scale: 262144.0
+Step 4500/50000 | Loss: 3.2190 | LR: 5.963937e-04 | Scale: 262144.0
+Checkpoint saved at step 4500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 4600/50000 | Loss: 3.1769 | LR: 5.961001e-04 | Scale: 262144.0
+Step 4700/50000 | Loss: 2.9947 | LR: 5.957952e-04 | Scale: 262144.0
+Step 4800/50000 | Loss: 3.1706 | LR: 5.954788e-04 | Scale: 262144.0
+Step 4900/50000 | Loss: 3.0203 | LR: 5.951511e-04 | Scale: 262144.0
+Step 5000/50000 | Loss: 2.9637 | LR: 5.948120e-04 | Scale: 262144.0
+Checkpoint saved at step 5000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 5100/50000 | Loss: 2.8341 | LR: 5.944616e-04 | Scale: 262144.0
+Step 5200/50000 | Loss: 2.8462 | LR: 5.940999e-04 | Scale: 262144.0
+Step 5300/50000 | Loss: 2.8688 | LR: 5.937268e-04 | Scale: 262144.0
+Step 5400/50000 | Loss: 2.7794 | LR: 5.933424e-04 | Scale: 262144.0
+Step 5500/50000 | Loss: 2.6883 | LR: 5.929468e-04 | Scale: 262144.0
+Checkpoint saved at step 5500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 5600/50000 | Loss: 2.6951 | LR: 5.925399e-04 | Scale: 262144.0
+Step 5700/50000 | Loss: 2.6574 | LR: 5.921217e-04 | Scale: 262144.0
+Step 5800/50000 | Loss: 2.6708 | LR: 5.916923e-04 | Scale: 262144.0
+Step 5900/50000 | Loss: 2.6979 | LR: 5.912518e-04 | Scale: 262144.0
+Step 6000/50000 | Loss: 2.6321 | LR: 5.908000e-04 | Scale: 524288.0
+Checkpoint saved at step 6000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 6100/50000 | Loss: 2.7279 | LR: 5.903370e-04 | Scale: 524288.0
+Step 6200/50000 | Loss: 2.6496 | LR: 5.898629e-04 | Scale: 524288.0
+Step 6300/50000 | Loss: 2.5458 | LR: 5.893777e-04 | Scale: 524288.0
+Step 6400/50000 | Loss: 2.4702 | LR: 5.888813e-04 | Scale: 524288.0
+Step 6500/50000 | Loss: 2.4711 | LR: 5.883739e-04 | Scale: 524288.0
+Checkpoint saved at step 6500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 6600/50000 | Loss: 2.4626 | LR: 5.878554e-04 | Scale: 524288.0
+Step 6700/50000 | Loss: 2.3652 | LR: 5.873258e-04 | Scale: 524288.0
+Step 6800/50000 | Loss: 2.4793 | LR: 5.867853e-04 | Scale: 524288.0
+Step 6900/50000 | Loss: 2.4992 | LR: 5.862337e-04 | Scale: 524288.0
+Step 7000/50000 | Loss: 2.4709 | LR: 5.856711e-04 | Scale: 524288.0
+Checkpoint saved at step 7000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 7100/50000 | Loss: 2.3673 | LR: 5.850976e-04 | Scale: 524288.0
+Step 7200/50000 | Loss: 2.4806 | LR: 5.845132e-04 | Scale: 524288.0
+Step 7300/50000 | Loss: 2.2874 | LR: 5.839179e-04 | Scale: 524288.0
+Step 7400/50000 | Loss: 2.3007 | LR: 5.833117e-04 | Scale: 524288.0
+Step 7500/50000 | Loss: 2.4640 | LR: 5.826946e-04 | Scale: 524288.0
+Checkpoint saved at step 7500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 7600/50000 | Loss: 2.3412 | LR: 5.820667e-04 | Scale: 524288.0
+Step 7700/50000 | Loss: 2.2308 | LR: 5.814280e-04 | Scale: 524288.0
+Step 7800/50000 | Loss: 2.3055 | LR: 5.807786e-04 | Scale: 524288.0
+Step 7900/50000 | Loss: 2.2550 | LR: 5.801184e-04 | Scale: 524288.0
+Step 8000/50000 | Loss: 2.2822 | LR: 5.794475e-04 | Scale: 1048576.0
+Checkpoint saved at step 8000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 8100/50000 | Loss: 2.2977 | LR: 5.787659e-04 | Scale: 1048576.0
+Step 8200/50000 | Loss: 2.0970 | LR: 5.780736e-04 | Scale: 1048576.0
+Step 8300/50000 | Loss: 2.2675 | LR: 5.773707e-04 | Scale: 1048576.0
+Step 8400/50000 | Loss: 2.2522 | LR: 5.766573e-04 | Scale: 1048576.0
+Step 8500/50000 | Loss: 2.2049 | LR: 5.759332e-04 | Scale: 1048576.0
+Checkpoint saved at step 8500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 8600/50000 | Loss: 2.2165 | LR: 5.751987e-04 | Scale: 1048576.0
+Step 8700/50000 | Loss: 2.2017 | LR: 5.744536e-04 | Scale: 1048576.0
+Step 8800/50000 | Loss: 2.1407 | LR: 5.736980e-04 | Scale: 1048576.0
+Step 8900/50000 | Loss: 2.2049 | LR: 5.729320e-04 | Scale: 1048576.0
+Step 9000/50000 | Loss: 2.1997 | LR: 5.721556e-04 | Scale: 1048576.0
+Checkpoint saved at step 9000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 9100/50000 | Loss: 2.2049 | LR: 5.713689e-04 | Scale: 1048576.0
+Step 9200/50000 | Loss: 2.1166 | LR: 5.705718e-04 | Scale: 1048576.0
+Step 9300/50000 | Loss: 2.2121 | LR: 5.697643e-04 | Scale: 1048576.0
+Step 9400/50000 | Loss: 2.0876 | LR: 5.689467e-04 | Scale: 1048576.0
+Step 9500/50000 | Loss: 2.2704 | LR: 5.681187e-04 | Scale: 1048576.0
+Checkpoint saved at step 9500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 9600/50000 | Loss: 2.1284 | LR: 5.672806e-04 | Scale: 1048576.0
+Step 9700/50000 | Loss: 2.1062 | LR: 5.664323e-04 | Scale: 1048576.0
+Step 9800/50000 | Loss: 2.1069 | LR: 5.655739e-04 | Scale: 1048576.0
+Step 9900/50000 | Loss: 2.1412 | LR: 5.647054e-04 | Scale: 1048576.0
+Step 10000/50000 | Loss: 2.0371 | LR: 5.638269e-04 | Scale: 2097152.0
+Checkpoint saved at step 10000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 10100/50000 | Loss: 2.1503 | LR: 5.629383e-04 | Scale: 2097152.0
+Step 10200/50000 | Loss: 1.9992 | LR: 5.620397e-04 | Scale: 2097152.0
+Step 10300/50000 | Loss: 2.0674 | LR: 5.611312e-04 | Scale: 2097152.0
+Step 10400/50000 | Loss: 1.9860 | LR: 5.602128e-04 | Scale: 2097152.0
+Step 10500/50000 | Loss: 2.0631 | LR: 5.592846e-04 | Scale: 2097152.0
+Checkpoint saved at step 10500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 10600/50000 | Loss: 2.0453 | LR: 5.583465e-04 | Scale: 2097152.0
+Step 10700/50000 | Loss: 2.1344 | LR: 5.573987e-04 | Scale: 2097152.0
+Step 10800/50000 | Loss: 2.0564 | LR: 5.564507e-04 | Scale: 1048576.0
+Step 10900/50000 | Loss: 1.9094 | LR: 5.554835e-04 | Scale: 1048576.0
+Step 11000/50000 | Loss: 2.0285 | LR: 5.545066e-04 | Scale: 1048576.0
+Checkpoint saved at step 11000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 11100/50000 | Loss: 1.9608 | LR: 5.535201e-04 | Scale: 1048576.0
+Step 11200/50000 | Loss: 1.9300 | LR: 5.525241e-04 | Scale: 1048576.0
+Step 11300/50000 | Loss: 2.0307 | LR: 5.515185e-04 | Scale: 1048576.0
+Step 11400/50000 | Loss: 1.8957 | LR: 5.505034e-04 | Scale: 1048576.0
+Step 11500/50000 | Loss: 1.9599 | LR: 5.494789e-04 | Scale: 1048576.0
+Checkpoint saved at step 11500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 11600/50000 | Loss: 1.9852 | LR: 5.484450e-04 | Scale: 1048576.0
+Step 11700/50000 | Loss: 1.9854 | LR: 5.474017e-04 | Scale: 1048576.0
+Step 11800/50000 | Loss: 1.9107 | LR: 5.463491e-04 | Scale: 1048576.0
+Step 11900/50000 | Loss: 1.9748 | LR: 5.452872e-04 | Scale: 1048576.0
+Step 12000/50000 | Loss: 1.9174 | LR: 5.442162e-04 | Scale: 1048576.0
+Checkpoint saved at step 12000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 12100/50000 | Loss: 1.8665 | LR: 5.431359e-04 | Scale: 1048576.0
+Step 12200/50000 | Loss: 1.8821 | LR: 5.420465e-04 | Scale: 1048576.0
+Step 12300/50000 | Loss: 1.9941 | LR: 5.409480e-04 | Scale: 1048576.0
+Step 12400/50000 | Loss: 2.0363 | LR: 5.398405e-04 | Scale: 1048576.0
+Step 12500/50000 | Loss: 1.9483 | LR: 5.387240e-04 | Scale: 1048576.0
+Checkpoint saved at step 12500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 12600/50000 | Loss: 1.9574 | LR: 5.375986e-04 | Scale: 1048576.0
+Step 12700/50000 | Loss: 1.8962 | LR: 5.364643e-04 | Scale: 1048576.0
+Step 12800/50000 | Loss: 1.8766 | LR: 5.353211e-04 | Scale: 2097152.0
+Step 12900/50000 | Loss: 1.8826 | LR: 5.341691e-04 | Scale: 2097152.0
+Step 13000/50000 | Loss: 1.8999 | LR: 5.330084e-04 | Scale: 2097152.0
+Checkpoint saved at step 13000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 13100/50000 | Loss: 1.9671 | LR: 5.318390e-04 | Scale: 2097152.0
+Step 13200/50000 | Loss: 1.8889 | LR: 5.306609e-04 | Scale: 2097152.0
+Step 13300/50000 | Loss: 1.8501 | LR: 5.294743e-04 | Scale: 2097152.0
+Step 13400/50000 | Loss: 1.8870 | LR: 5.282791e-04 | Scale: 2097152.0
+Step 13500/50000 | Loss: 1.9584 | LR: 5.270754e-04 | Scale: 2097152.0
+Checkpoint saved at step 13500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 13600/50000 | Loss: 1.8796 | LR: 5.258632e-04 | Scale: 2097152.0
+Step 13700/50000 | Loss: 1.8755 | LR: 5.246427e-04 | Scale: 2097152.0
+Step 13800/50000 | Loss: 1.7333 | LR: 5.234139e-04 | Scale: 2097152.0
+Step 13900/50000 | Loss: 1.8494 | LR: 5.221767e-04 | Scale: 2097152.0
+Step 14000/50000 | Loss: 1.8090 | LR: 5.209313e-04 | Scale: 2097152.0
+Checkpoint saved at step 14000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 14100/50000 | Loss: 1.9109 | LR: 5.196778e-04 | Scale: 2097152.0
+Step 14200/50000 | Loss: 1.8921 | LR: 5.184161e-04 | Scale: 2097152.0
+Step 14300/50000 | Loss: 1.7921 | LR: 5.171463e-04 | Scale: 2097152.0
+Step 14400/50000 | Loss: 1.9652 | LR: 5.158686e-04 | Scale: 2097152.0
+Step 14500/50000 | Loss: 1.8855 | LR: 5.145828e-04 | Scale: 2097152.0
+Checkpoint saved at step 14500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 14600/50000 | Loss: 1.8239 | LR: 5.132892e-04 | Scale: 2097152.0
+Step 14700/50000 | Loss: 1.8347 | LR: 5.119877e-04 | Scale: 2097152.0
+Step 14800/50000 | Loss: 1.8721 | LR: 5.106784e-04 | Scale: 4194304.0
+Step 14900/50000 | Loss: 1.8492 | LR: 5.093746e-04 | Scale: 2097152.0
+Step 15000/50000 | Loss: 1.9115 | LR: 5.080499e-04 | Scale: 2097152.0
+Checkpoint saved at step 15000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 15100/50000 | Loss: 1.7321 | LR: 5.067177e-04 | Scale: 2097152.0
+Step 15200/50000 | Loss: 1.9126 | LR: 5.053778e-04 | Scale: 2097152.0
+Step 15300/50000 | Loss: 1.8029 | LR: 5.040305e-04 | Scale: 2097152.0
+Step 15400/50000 | Loss: 1.8432 | LR: 5.026757e-04 | Scale: 2097152.0
+Step 15500/50000 | Loss: 1.8551 | LR: 5.013135e-04 | Scale: 2097152.0
+Checkpoint saved at step 15500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 15600/50000 | Loss: 1.8292 | LR: 4.999440e-04 | Scale: 2097152.0
+Step 15700/50000 | Loss: 1.7917 | LR: 4.985672e-04 | Scale: 2097152.0
+Step 15800/50000 | Loss: 1.6140 | LR: 4.971831e-04 | Scale: 2097152.0
+Step 15900/50000 | Loss: 1.7644 | LR: 4.957919e-04 | Scale: 2097152.0
+Step 16000/50000 | Loss: 1.6309 | LR: 4.943936e-04 | Scale: 2097152.0
+Checkpoint saved at step 16000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 16100/50000 | Loss: 1.7377 | LR: 4.929883e-04 | Scale: 2097152.0
+Step 16200/50000 | Loss: 1.8645 | LR: 4.915760e-04 | Scale: 2097152.0
+Step 16300/50000 | Loss: 1.8314 | LR: 4.901709e-04 | Scale: 1048576.0
+Step 16400/50000 | Loss: 1.8357 | LR: 4.887449e-04 | Scale: 1048576.0
+Step 16500/50000 | Loss: 1.8770 | LR: 4.873121e-04 | Scale: 1048576.0
+Checkpoint saved at step 16500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 16600/50000 | Loss: 1.6818 | LR: 4.858725e-04 | Scale: 1048576.0
+Step 16700/50000 | Loss: 1.7619 | LR: 4.844262e-04 | Scale: 1048576.0
+Step 16800/50000 | Loss: 1.7966 | LR: 4.829734e-04 | Scale: 1048576.0
+Step 16900/50000 | Loss: 1.7423 | LR: 4.815140e-04 | Scale: 1048576.0
+Step 17000/50000 | Loss: 1.7927 | LR: 4.800480e-04 | Scale: 1048576.0
+Checkpoint saved at step 17000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 17100/50000 | Loss: 1.7623 | LR: 4.785757e-04 | Scale: 1048576.0
+Step 17200/50000 | Loss: 1.7664 | LR: 4.770970e-04 | Scale: 1048576.0
+Step 17300/50000 | Loss: 1.7777 | LR: 4.756120e-04 | Scale: 1048576.0
+Step 17400/50000 | Loss: 1.8166 | LR: 4.741208e-04 | Scale: 1048576.0
+Step 17500/50000 | Loss: 1.7083 | LR: 4.726233e-04 | Scale: 1048576.0
+Checkpoint saved at step 17500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 17600/50000 | Loss: 1.7757 | LR: 4.711198e-04 | Scale: 1048576.0
+Step 17700/50000 | Loss: 1.8708 | LR: 4.696102e-04 | Scale: 1048576.0
+Step 17800/50000 | Loss: 1.7935 | LR: 4.680947e-04 | Scale: 1048576.0
+Step 17900/50000 | Loss: 1.7477 | LR: 4.665732e-04 | Scale: 1048576.0
+Step 18000/50000 | Loss: 1.7389 | LR: 4.650459e-04 | Scale: 1048576.0
+Checkpoint saved at step 18000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 18100/50000 | Loss: 1.8020 | LR: 4.635128e-04 | Scale: 1048576.0
+Step 18200/50000 | Loss: 1.7906 | LR: 4.619740e-04 | Scale: 1048576.0
+Step 18300/50000 | Loss: 1.6642 | LR: 4.604295e-04 | Scale: 2097152.0
+Step 18400/50000 | Loss: 1.6848 | LR: 4.588795e-04 | Scale: 2097152.0
+Step 18500/50000 | Loss: 1.7497 | LR: 4.573239e-04 | Scale: 2097152.0
+Checkpoint saved at step 18500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 18600/50000 | Loss: 1.7397 | LR: 4.557628e-04 | Scale: 2097152.0
+Step 18700/50000 | Loss: 1.7670 | LR: 4.541964e-04 | Scale: 2097152.0
+Step 18800/50000 | Loss: 1.6841 | LR: 4.526247e-04 | Scale: 2097152.0
+Step 18900/50000 | Loss: 1.6222 | LR: 4.510477e-04 | Scale: 2097152.0
+Step 19000/50000 | Loss: 1.7354 | LR: 4.494655e-04 | Scale: 2097152.0
+Checkpoint saved at step 19000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 19100/50000 | Loss: 1.6198 | LR: 4.478782e-04 | Scale: 2097152.0
+Step 19200/50000 | Loss: 1.6662 | LR: 4.462858e-04 | Scale: 2097152.0
+Step 19300/50000 | Loss: 1.7370 | LR: 4.446885e-04 | Scale: 2097152.0
+Step 19400/50000 | Loss: 1.6641 | LR: 4.430863e-04 | Scale: 2097152.0
+Step 19500/50000 | Loss: 1.7153 | LR: 4.414792e-04 | Scale: 2097152.0
+Checkpoint saved at step 19500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 19600/50000 | Loss: 1.7147 | LR: 4.398673e-04 | Scale: 2097152.0
+Step 19700/50000 | Loss: 1.6499 | LR: 4.382508e-04 | Scale: 2097152.0
+Step 19800/50000 | Loss: 1.7045 | LR: 4.366295e-04 | Scale: 2097152.0
+Step 19900/50000 | Loss: 1.7010 | LR: 4.350038e-04 | Scale: 2097152.0
+Step 20000/50000 | Loss: 1.7627 | LR: 4.333735e-04 | Scale: 2097152.0
+Checkpoint saved at step 20000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 20100/50000 | Loss: 1.7539 | LR: 4.317388e-04 | Scale: 2097152.0
+Step 20200/50000 | Loss: 1.6742 | LR: 4.300997e-04 | Scale: 2097152.0
+Step 20300/50000 | Loss: 1.6819 | LR: 4.284729e-04 | Scale: 2097152.0
+Step 20400/50000 | Loss: 1.7069 | LR: 4.268253e-04 | Scale: 2097152.0
+Step 20500/50000 | Loss: 1.7045 | LR: 4.251737e-04 | Scale: 2097152.0
+Checkpoint saved at step 20500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 20600/50000 | Loss: 1.7023 | LR: 4.235179e-04 | Scale: 2097152.0
+Step 20700/50000 | Loss: 1.7836 | LR: 4.218582e-04 | Scale: 2097152.0
+Step 20800/50000 | Loss: 1.5850 | LR: 4.201945e-04 | Scale: 2097152.0
+Step 20900/50000 | Loss: 1.6899 | LR: 4.185269e-04 | Scale: 2097152.0
+Step 21000/50000 | Loss: 1.7863 | LR: 4.168556e-04 | Scale: 2097152.0
+Checkpoint saved at step 21000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 21100/50000 | Loss: 1.6227 | LR: 4.151805e-04 | Scale: 2097152.0
+Step 21200/50000 | Loss: 1.7101 | LR: 4.135018e-04 | Scale: 2097152.0
+Step 21300/50000 | Loss: 1.6416 | LR: 4.118195e-04 | Scale: 2097152.0
+Step 21400/50000 | Loss: 1.5712 | LR: 4.101337e-04 | Scale: 2097152.0
+Step 21500/50000 | Loss: 1.7623 | LR: 4.084445e-04 | Scale: 2097152.0
+Checkpoint saved at step 21500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 21600/50000 | Loss: 1.6271 | LR: 4.067519e-04 | Scale: 2097152.0
+Step 21700/50000 | Loss: 1.6758 | LR: 4.050560e-04 | Scale: 2097152.0
+Step 21800/50000 | Loss: 1.6750 | LR: 4.033570e-04 | Scale: 2097152.0
+Step 21900/50000 | Loss: 1.7750 | LR: 4.016547e-04 | Scale: 2097152.0
+Step 22000/50000 | Loss: 1.7175 | LR: 3.999494e-04 | Scale: 2097152.0
+Checkpoint saved at step 22000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 22100/50000 | Loss: 1.6512 | LR: 3.982582e-04 | Scale: 1048576.0
+Step 22200/50000 | Loss: 1.6470 | LR: 3.965470e-04 | Scale: 1048576.0
+Step 22300/50000 | Loss: 1.7143 | LR: 3.948330e-04 | Scale: 1048576.0
+Step 22400/50000 | Loss: 1.6450 | LR: 3.931162e-04 | Scale: 1048576.0
+Step 22500/50000 | Loss: 1.6213 | LR: 3.913966e-04 | Scale: 1048576.0
+Checkpoint saved at step 22500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 22600/50000 | Loss: 1.5471 | LR: 3.896745e-04 | Scale: 1048576.0
+Step 22700/50000 | Loss: 1.5717 | LR: 3.879498e-04 | Scale: 1048576.0
+Step 22800/50000 | Loss: 1.6560 | LR: 3.862226e-04 | Scale: 1048576.0
+Step 22900/50000 | Loss: 1.5356 | LR: 3.844930e-04 | Scale: 1048576.0
+Step 23000/50000 | Loss: 1.6546 | LR: 3.827610e-04 | Scale: 1048576.0
+Checkpoint saved at step 23000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 23100/50000 | Loss: 1.7322 | LR: 3.810268e-04 | Scale: 1048576.0
+Step 23200/50000 | Loss: 1.7092 | LR: 3.792905e-04 | Scale: 1048576.0
+Step 23300/50000 | Loss: 1.5663 | LR: 3.775520e-04 | Scale: 1048576.0
+Step 23400/50000 | Loss: 1.6085 | LR: 3.758114e-04 | Scale: 1048576.0
+Step 23500/50000 | Loss: 1.6283 | LR: 3.740690e-04 | Scale: 1048576.0
+Checkpoint saved at step 23500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 23600/50000 | Loss: 1.5703 | LR: 3.723246e-04 | Scale: 1048576.0
+Step 23700/50000 | Loss: 1.7253 | LR: 3.705784e-04 | Scale: 1048576.0
+Step 23800/50000 | Loss: 1.6179 | LR: 3.688479e-04 | Scale: 524288.0
+Step 23900/50000 | Loss: 1.6931 | LR: 3.670984e-04 | Scale: 524288.0
+Step 24000/50000 | Loss: 1.5537 | LR: 3.653472e-04 | Scale: 524288.0
+Checkpoint saved at step 24000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 24100/50000 | Loss: 1.6201 | LR: 3.635945e-04 | Scale: 524288.0
+Step 24200/50000 | Loss: 1.6443 | LR: 3.618404e-04 | Scale: 524288.0
+Step 24300/50000 | Loss: 1.6438 | LR: 3.600849e-04 | Scale: 524288.0
+Step 24400/50000 | Loss: 1.7544 | LR: 3.583281e-04 | Scale: 524288.0
+Step 24500/50000 | Loss: 1.6752 | LR: 3.565701e-04 | Scale: 524288.0
+Checkpoint saved at step 24500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 24600/50000 | Loss: 1.6253 | LR: 3.548110e-04 | Scale: 524288.0
+Step 24700/50000 | Loss: 1.6992 | LR: 3.530508e-04 | Scale: 524288.0
+Step 24800/50000 | Loss: 1.5567 | LR: 3.512897e-04 | Scale: 524288.0
+Step 24900/50000 | Loss: 1.6137 | LR: 3.495276e-04 | Scale: 524288.0
+Step 25000/50000 | Loss: 1.6426 | LR: 3.477646e-04 | Scale: 524288.0
+Checkpoint saved at step 25000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 25100/50000 | Loss: 1.6616 | LR: 3.460010e-04 | Scale: 524288.0
+Step 25200/50000 | Loss: 1.6395 | LR: 3.442366e-04 | Scale: 524288.0
+Step 25300/50000 | Loss: 1.6963 | LR: 3.424716e-04 | Scale: 524288.0
+Step 25400/50000 | Loss: 1.6561 | LR: 3.407061e-04 | Scale: 524288.0
+Step 25500/50000 | Loss: 1.5518 | LR: 3.389401e-04 | Scale: 524288.0
+Checkpoint saved at step 25500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 25600/50000 | Loss: 1.6979 | LR: 3.371738e-04 | Scale: 524288.0
+Step 25700/50000 | Loss: 1.5976 | LR: 3.354071e-04 | Scale: 524288.0
+Step 25800/50000 | Loss: 1.5194 | LR: 3.336402e-04 | Scale: 1048576.0
+Step 25900/50000 | Loss: 1.5096 | LR: 3.318732e-04 | Scale: 1048576.0
+Step 26000/50000 | Loss: 1.6271 | LR: 3.301060e-04 | Scale: 1048576.0
+Checkpoint saved at step 26000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 26100/50000 | Loss: 1.4973 | LR: 3.283389e-04 | Scale: 1048576.0
+Step 26200/50000 | Loss: 1.6244 | LR: 3.265718e-04 | Scale: 1048576.0
+Step 26300/50000 | Loss: 1.6062 | LR: 3.248049e-04 | Scale: 1048576.0
+Step 26400/50000 | Loss: 1.5836 | LR: 3.230382e-04 | Scale: 1048576.0
+Step 26500/50000 | Loss: 1.5186 | LR: 3.212718e-04 | Scale: 1048576.0
+Checkpoint saved at step 26500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 26600/50000 | Loss: 1.4500 | LR: 3.195058e-04 | Scale: 1048576.0
+Step 26700/50000 | Loss: 1.6975 | LR: 3.177402e-04 | Scale: 1048576.0
+Step 26800/50000 | Loss: 1.5997 | LR: 3.159752e-04 | Scale: 1048576.0
+Step 26900/50000 | Loss: 1.5436 | LR: 3.142107e-04 | Scale: 1048576.0
+Step 27000/50000 | Loss: 1.5233 | LR: 3.124470e-04 | Scale: 1048576.0
+Checkpoint saved at step 27000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 27100/50000 | Loss: 1.6211 | LR: 3.106839e-04 | Scale: 1048576.0
+Step 27200/50000 | Loss: 1.5577 | LR: 3.089217e-04 | Scale: 1048576.0
+Step 27300/50000 | Loss: 1.6502 | LR: 3.071605e-04 | Scale: 1048576.0
+Step 27400/50000 | Loss: 1.5951 | LR: 3.054001e-04 | Scale: 1048576.0
+Step 27500/50000 | Loss: 1.5415 | LR: 3.036409e-04 | Scale: 1048576.0
+Checkpoint saved at step 27500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 27600/50000 | Loss: 1.5982 | LR: 3.018828e-04 | Scale: 1048576.0
+Step 27700/50000 | Loss: 1.4756 | LR: 3.001258e-04 | Scale: 1048576.0
+Step 27800/50000 | Loss: 1.6717 | LR: 2.983702e-04 | Scale: 2097152.0
+Step 27900/50000 | Loss: 1.5786 | LR: 2.966159e-04 | Scale: 2097152.0
+Step 28000/50000 | Loss: 1.5792 | LR: 2.948631e-04 | Scale: 2097152.0
+Checkpoint saved at step 28000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 28100/50000 | Loss: 1.6586 | LR: 2.931117e-04 | Scale: 2097152.0
+Step 28200/50000 | Loss: 1.5829 | LR: 2.913619e-04 | Scale: 2097152.0
+Step 28300/50000 | Loss: 1.6053 | LR: 2.896138e-04 | Scale: 2097152.0
+Step 28400/50000 | Loss: 1.6508 | LR: 2.878674e-04 | Scale: 2097152.0
+Step 28500/50000 | Loss: 1.4939 | LR: 2.861228e-04 | Scale: 2097152.0
+Checkpoint saved at step 28500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 28600/50000 | Loss: 1.5565 | LR: 2.843801e-04 | Scale: 2097152.0
+Step 28700/50000 | Loss: 1.5511 | LR: 2.826394e-04 | Scale: 2097152.0
+Step 28800/50000 | Loss: 1.7129 | LR: 2.809007e-04 | Scale: 2097152.0
+Step 28900/50000 | Loss: 1.5384 | LR: 2.791640e-04 | Scale: 2097152.0
+Step 29000/50000 | Loss: 1.4731 | LR: 2.774296e-04 | Scale: 2097152.0
+Checkpoint saved at step 29000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 29100/50000 | Loss: 1.6141 | LR: 2.757147e-04 | Scale: 1048576.0
+Step 29200/50000 | Loss: 1.6235 | LR: 2.739848e-04 | Scale: 1048576.0
+Step 29300/50000 | Loss: 1.6710 | LR: 2.722574e-04 | Scale: 1048576.0
+Step 29400/50000 | Loss: 1.4771 | LR: 2.705323e-04 | Scale: 1048576.0
+Step 29500/50000 | Loss: 1.5668 | LR: 2.688099e-04 | Scale: 1048576.0
+Checkpoint saved at step 29500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 29600/50000 | Loss: 1.6256 | LR: 2.670900e-04 | Scale: 1048576.0
+Step 29700/50000 | Loss: 1.4894 | LR: 2.653729e-04 | Scale: 1048576.0
+Step 29800/50000 | Loss: 1.5946 | LR: 2.636585e-04 | Scale: 1048576.0
+Step 29900/50000 | Loss: 1.6776 | LR: 2.619470e-04 | Scale: 1048576.0
+Step 30000/50000 | Loss: 1.5726 | LR: 2.602384e-04 | Scale: 1048576.0
+Checkpoint saved at step 30000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 30100/50000 | Loss: 1.5296 | LR: 2.585327e-04 | Scale: 1048576.0
+Step 30200/50000 | Loss: 1.4832 | LR: 2.568301e-04 | Scale: 1048576.0
+Step 30300/50000 | Loss: 1.5593 | LR: 2.551307e-04 | Scale: 1048576.0
+Step 30400/50000 | Loss: 1.4935 | LR: 2.534345e-04 | Scale: 1048576.0
+Step 30500/50000 | Loss: 1.6302 | LR: 2.517415e-04 | Scale: 1048576.0
+Checkpoint saved at step 30500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 30600/50000 | Loss: 1.6132 | LR: 2.500519e-04 | Scale: 1048576.0
+Step 30700/50000 | Loss: 1.5589 | LR: 2.483657e-04 | Scale: 1048576.0
+Step 30800/50000 | Loss: 1.5261 | LR: 2.466831e-04 | Scale: 1048576.0
+Step 30900/50000 | Loss: 1.4258 | LR: 2.450040e-04 | Scale: 1048576.0
+Step 31000/50000 | Loss: 1.5344 | LR: 2.433285e-04 | Scale: 1048576.0
+Checkpoint saved at step 31000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 31100/50000 | Loss: 1.6156 | LR: 2.416567e-04 | Scale: 2097152.0
+Step 31200/50000 | Loss: 1.5490 | LR: 2.399888e-04 | Scale: 2097152.0
+Step 31300/50000 | Loss: 1.6696 | LR: 2.383413e-04 | Scale: 1048576.0
+Step 31400/50000 | Loss: 1.4332 | LR: 2.366810e-04 | Scale: 1048576.0
+Step 31500/50000 | Loss: 1.6395 | LR: 2.350248e-04 | Scale: 1048576.0
+Checkpoint saved at step 31500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 31600/50000 | Loss: 1.5876 | LR: 2.333726e-04 | Scale: 1048576.0
+Step 31700/50000 | Loss: 1.6917 | LR: 2.317246e-04 | Scale: 1048576.0
+Step 31800/50000 | Loss: 1.5286 | LR: 2.300808e-04 | Scale: 1048576.0
+Step 31900/50000 | Loss: 1.5001 | LR: 2.284413e-04 | Scale: 1048576.0
+Step 32000/50000 | Loss: 1.5697 | LR: 2.268061e-04 | Scale: 1048576.0
+Checkpoint saved at step 32000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 32100/50000 | Loss: 1.6313 | LR: 2.251753e-04 | Scale: 1048576.0
+Step 32200/50000 | Loss: 1.5277 | LR: 2.235491e-04 | Scale: 1048576.0
+Step 32300/50000 | Loss: 1.4405 | LR: 2.219274e-04 | Scale: 1048576.0
+Step 32400/50000 | Loss: 1.5527 | LR: 2.203103e-04 | Scale: 1048576.0
+Step 32500/50000 | Loss: 1.5312 | LR: 2.186979e-04 | Scale: 1048576.0
+Checkpoint saved at step 32500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 32600/50000 | Loss: 1.5065 | LR: 2.170903e-04 | Scale: 1048576.0
+Step 32700/50000 | Loss: 1.5083 | LR: 2.154875e-04 | Scale: 1048576.0
+Step 32800/50000 | Loss: 1.5051 | LR: 2.138896e-04 | Scale: 1048576.0
+Step 32900/50000 | Loss: 1.4697 | LR: 2.122967e-04 | Scale: 1048576.0
+Step 33000/50000 | Loss: 1.5328 | LR: 2.107089e-04 | Scale: 1048576.0
+Checkpoint saved at step 33000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 33100/50000 | Loss: 1.5153 | LR: 2.091261e-04 | Scale: 1048576.0
+Step 33200/50000 | Loss: 1.5751 | LR: 2.075485e-04 | Scale: 1048576.0
+Step 33300/50000 | Loss: 1.3840 | LR: 2.059762e-04 | Scale: 2097152.0
+Step 33400/50000 | Loss: 1.4740 | LR: 2.044249e-04 | Scale: 1048576.0
+Step 33500/50000 | Loss: 1.5123 | LR: 2.028632e-04 | Scale: 1048576.0
+Checkpoint saved at step 33500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 33600/50000 | Loss: 1.6338 | LR: 2.013069e-04 | Scale: 1048576.0
+Step 33700/50000 | Loss: 1.5175 | LR: 1.997562e-04 | Scale: 1048576.0
+Step 33800/50000 | Loss: 1.5043 | LR: 1.982111e-04 | Scale: 1048576.0
+Step 33900/50000 | Loss: 1.4316 | LR: 1.966715e-04 | Scale: 1048576.0
+Step 34000/50000 | Loss: 1.6171 | LR: 1.951378e-04 | Scale: 1048576.0
+Checkpoint saved at step 34000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 34100/50000 | Loss: 1.5915 | LR: 1.936097e-04 | Scale: 1048576.0
+Step 34200/50000 | Loss: 1.5018 | LR: 1.920876e-04 | Scale: 1048576.0
+Step 34300/50000 | Loss: 1.5396 | LR: 1.905713e-04 | Scale: 1048576.0
+Step 34400/50000 | Loss: 1.4451 | LR: 1.890610e-04 | Scale: 1048576.0
+Step 34500/50000 | Loss: 1.5466 | LR: 1.875568e-04 | Scale: 1048576.0
+Checkpoint saved at step 34500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+
+
+
+Device: cuda
+Checkpoint: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Copying token file to local storage...
+Loaded token dataset: 462,302,769 tokens
+Loading checkpoint: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Checkpoint step: 34500
+Resuming at loop step: 34500
+Restored learning rate: 1.875568e-04
+torch.compile enabled.
+W1028 14:46:26.171000 442 torch/_inductor/utils.py:1731] [0/0] Not enough SMs to use max_autotune_gemm mode
+Step 34600/50000 | Loss: 1.5383 | LR: 1.860586e-04 | Scale: 1048576.0
+Step 34700/50000 | Loss: 1.5972 | LR: 1.845666e-04 | Scale: 1048576.0
+Step 34800/50000 | Loss: 1.4659 | LR: 1.830809e-04 | Scale: 1048576.0
+Step 34900/50000 | Loss: 1.5767 | LR: 1.816014e-04 | Scale: 1048576.0
+Step 35000/50000 | Loss: 1.5033 | LR: 1.801283e-04 | Scale: 1048576.0
+Checkpoint saved at step 35000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 35100/50000 | Loss: 1.4520 | LR: 1.786616e-04 | Scale: 1048576.0
+Step 35200/50000 | Loss: 1.7144 | LR: 1.772160e-04 | Scale: 524288.0
+Step 35300/50000 | Loss: 1.4748 | LR: 1.757623e-04 | Scale: 524288.0
+Step 35400/50000 | Loss: 1.4890 | LR: 1.743151e-04 | Scale: 524288.0
+Step 35500/50000 | Loss: 1.5687 | LR: 1.728747e-04 | Scale: 524288.0
+Checkpoint saved at step 35500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 35600/50000 | Loss: 1.4691 | LR: 1.714410e-04 | Scale: 524288.0
+Step 35700/50000 | Loss: 1.5466 | LR: 1.700141e-04 | Scale: 524288.0
+Step 35800/50000 | Loss: 1.4583 | LR: 1.685940e-04 | Scale: 524288.0
+Step 35900/50000 | Loss: 1.4691 | LR: 1.671808e-04 | Scale: 524288.0
+Step 36000/50000 | Loss: 1.5265 | LR: 1.657746e-04 | Scale: 524288.0
+Checkpoint saved at step 36000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 36100/50000 | Loss: 1.5851 | LR: 1.643755e-04 | Scale: 524288.0
+Step 36200/50000 | Loss: 1.4763 | LR: 1.629834e-04 | Scale: 524288.0
+Step 36300/50000 | Loss: 1.4507 | LR: 1.615985e-04 | Scale: 524288.0
+Step 36400/50000 | Loss: 1.4706 | LR: 1.602209e-04 | Scale: 524288.0
+Step 36500/50000 | Loss: 1.5262 | LR: 1.588505e-04 | Scale: 524288.0
+Checkpoint saved at step 36500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 36600/50000 | Loss: 1.5872 | LR: 1.574874e-04 | Scale: 524288.0
+Step 36700/50000 | Loss: 1.4795 | LR: 1.561317e-04 | Scale: 524288.0
+Step 36800/50000 | Loss: 1.5340 | LR: 1.547834e-04 | Scale: 524288.0
+Step 36900/50000 | Loss: 1.4334 | LR: 1.534427e-04 | Scale: 524288.0
+Step 37000/50000 | Loss: 1.4639 | LR: 1.521095e-04 | Scale: 524288.0
+Checkpoint saved at step 37000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 37100/50000 | Loss: 1.4406 | LR: 1.507840e-04 | Scale: 524288.0
+Step 37200/50000 | Loss: 1.5582 | LR: 1.494661e-04 | Scale: 1048576.0
+Step 37300/50000 | Loss: 1.4358 | LR: 1.481560e-04 | Scale: 1048576.0
+Step 37400/50000 | Loss: 1.5095 | LR: 1.468536e-04 | Scale: 1048576.0
+Step 37500/50000 | Loss: 1.4883 | LR: 1.455591e-04 | Scale: 1048576.0
+Checkpoint saved at step 37500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 37600/50000 | Loss: 1.5185 | LR: 1.442725e-04 | Scale: 1048576.0
+Step 37700/50000 | Loss: 1.5234 | LR: 1.429938e-04 | Scale: 1048576.0
+Step 37800/50000 | Loss: 1.4924 | LR: 1.417232e-04 | Scale: 1048576.0
+Step 37900/50000 | Loss: 1.5055 | LR: 1.404606e-04 | Scale: 1048576.0
+Step 38000/50000 | Loss: 1.5799 | LR: 1.392062e-04 | Scale: 1048576.0
+Checkpoint saved at step 38000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 38100/50000 | Loss: 1.4655 | LR: 1.379599e-04 | Scale: 1048576.0
+Step 38200/50000 | Loss: 1.4978 | LR: 1.367218e-04 | Scale: 1048576.0
+Step 38300/50000 | Loss: 1.4726 | LR: 1.354920e-04 | Scale: 1048576.0
+Step 38400/50000 | Loss: 1.4881 | LR: 1.342706e-04 | Scale: 1048576.0
+Step 38500/50000 | Loss: 1.4595 | LR: 1.330575e-04 | Scale: 1048576.0
+Checkpoint saved at step 38500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 38600/50000 | Loss: 1.3782 | LR: 1.318529e-04 | Scale: 1048576.0
+Step 38700/50000 | Loss: 1.4698 | LR: 1.306568e-04 | Scale: 1048576.0
+Step 38800/50000 | Loss: 1.4898 | LR: 1.294692e-04 | Scale: 1048576.0
+Step 38900/50000 | Loss: 1.4498 | LR: 1.282902e-04 | Scale: 1048576.0
+Step 39000/50000 | Loss: 1.4877 | LR: 1.271315e-04 | Scale: 524288.0
+Checkpoint saved at step 39000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 39100/50000 | Loss: 1.4901 | LR: 1.259697e-04 | Scale: 524288.0
+Step 39200/50000 | Loss: 1.5069 | LR: 1.248167e-04 | Scale: 524288.0
+Step 39300/50000 | Loss: 1.5699 | LR: 1.236725e-04 | Scale: 524288.0
+Step 39400/50000 | Loss: 1.4766 | LR: 1.225371e-04 | Scale: 524288.0
+Step 39500/50000 | Loss: 1.5318 | LR: 1.214105e-04 | Scale: 524288.0
+Checkpoint saved at step 39500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 39600/50000 | Loss: 1.4896 | LR: 1.202930e-04 | Scale: 524288.0
+Step 39700/50000 | Loss: 1.4159 | LR: 1.191844e-04 | Scale: 524288.0
+Step 39800/50000 | Loss: 1.4661 | LR: 1.180848e-04 | Scale: 524288.0
+Step 39900/50000 | Loss: 1.3779 | LR: 1.169943e-04 | Scale: 524288.0
+Step 40000/50000 | Loss: 1.5078 | LR: 1.159130e-04 | Scale: 524288.0
+Checkpoint saved at step 40000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 40100/50000 | Loss: 1.5473 | LR: 1.148408e-04 | Scale: 524288.0
+Step 40200/50000 | Loss: 1.4508 | LR: 1.137778e-04 | Scale: 524288.0
+Step 40300/50000 | Loss: 1.4776 | LR: 1.127241e-04 | Scale: 524288.0
+Step 40400/50000 | Loss: 1.5029 | LR: 1.116797e-04 | Scale: 524288.0
+Step 40500/50000 | Loss: 1.5158 | LR: 1.106447e-04 | Scale: 524288.0
+Checkpoint saved at step 40500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 40600/50000 | Loss: 1.4424 | LR: 1.096190e-04 | Scale: 524288.0
+Step 40700/50000 | Loss: 1.4129 | LR: 1.086028e-04 | Scale: 524288.0
+Step 40800/50000 | Loss: 1.5451 | LR: 1.075961e-04 | Scale: 524288.0
+Step 40900/50000 | Loss: 1.5865 | LR: 1.065989e-04 | Scale: 524288.0
+Step 41000/50000 | Loss: 1.4784 | LR: 1.056113e-04 | Scale: 1048576.0
+Checkpoint saved at step 41000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 41100/50000 | Loss: 1.4747 | LR: 1.046332e-04 | Scale: 1048576.0
+Step 41200/50000 | Loss: 1.4593 | LR: 1.036649e-04 | Scale: 1048576.0
+Step 41300/50000 | Loss: 1.4930 | LR: 1.027062e-04 | Scale: 1048576.0
+Step 41400/50000 | Loss: 1.5078 | LR: 1.017573e-04 | Scale: 1048576.0
+Step 41500/50000 | Loss: 1.4811 | LR: 1.008181e-04 | Scale: 1048576.0
+Checkpoint saved at step 41500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 41600/50000 | Loss: 1.3811 | LR: 9.988878e-05 | Scale: 1048576.0
+Step 41700/50000 | Loss: 1.4921 | LR: 9.896930e-05 | Scale: 1048576.0
+Step 41800/50000 | Loss: 1.3842 | LR: 9.805972e-05 | Scale: 1048576.0
+Step 41900/50000 | Loss: 1.5291 | LR: 9.716007e-05 | Scale: 1048576.0
+Step 42000/50000 | Loss: 1.5097 | LR: 9.627039e-05 | Scale: 1048576.0
+Checkpoint saved at step 42000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 42100/50000 | Loss: 1.4444 | LR: 9.539073e-05 | Scale: 1048576.0
+Step 42200/50000 | Loss: 1.5082 | LR: 9.452112e-05 | Scale: 1048576.0
+Step 42300/50000 | Loss: 1.5341 | LR: 9.366160e-05 | Scale: 1048576.0
+Step 42400/50000 | Loss: 1.5182 | LR: 9.281219e-05 | Scale: 1048576.0
+Step 42500/50000 | Loss: 1.5345 | LR: 9.197295e-05 | Scale: 1048576.0
+Checkpoint saved at step 42500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 42600/50000 | Loss: 1.4817 | LR: 9.114391e-05 | Scale: 1048576.0
+Step 42700/50000 | Loss: 1.4611 | LR: 9.032510e-05 | Scale: 1048576.0
+Step 42800/50000 | Loss: 1.4268 | LR: 8.951655e-05 | Scale: 1048576.0
+Step 42900/50000 | Loss: 1.5081 | LR: 8.871831e-05 | Scale: 1048576.0
+Step 43000/50000 | Loss: 1.4093 | LR: 8.793040e-05 | Scale: 2097152.0
+Checkpoint saved at step 43000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 43100/50000 | Loss: 1.4207 | LR: 8.716058e-05 | Scale: 1048576.0
+Step 43200/50000 | Loss: 1.4030 | LR: 8.640096e-05 | Scale: 524288.0
+Step 43300/50000 | Loss: 1.4172 | LR: 8.564405e-05 | Scale: 524288.0
+Step 43400/50000 | Loss: 1.5033 | LR: 8.489761e-05 | Scale: 524288.0
+Step 43500/50000 | Loss: 1.4993 | LR: 8.416167e-05 | Scale: 524288.0
+Checkpoint saved at step 43500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 43600/50000 | Loss: 1.5813 | LR: 8.343625e-05 | Scale: 524288.0
+Step 43700/50000 | Loss: 1.6057 | LR: 8.272140e-05 | Scale: 524288.0
+Step 43800/50000 | Loss: 1.4701 | LR: 8.201715e-05 | Scale: 524288.0
+Step 43900/50000 | Loss: 1.5571 | LR: 8.132351e-05 | Scale: 524288.0
+Step 44000/50000 | Loss: 1.5454 | LR: 8.064053e-05 | Scale: 524288.0
+Checkpoint saved at step 44000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 44100/50000 | Loss: 1.3879 | LR: 7.996823e-05 | Scale: 524288.0
+Step 44200/50000 | Loss: 1.4695 | LR: 7.930664e-05 | Scale: 524288.0
+Step 44300/50000 | Loss: 1.4507 | LR: 7.865579e-05 | Scale: 524288.0
+Step 44400/50000 | Loss: 1.4052 | LR: 7.801570e-05 | Scale: 524288.0
+Step 44500/50000 | Loss: 1.4344 | LR: 7.738641e-05 | Scale: 524288.0
+Checkpoint saved at step 44500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 44600/50000 | Loss: 1.4619 | LR: 7.676794e-05 | Scale: 524288.0
+Step 44700/50000 | Loss: 1.4392 | LR: 7.616032e-05 | Scale: 524288.0
+Step 44800/50000 | Loss: 1.4334 | LR: 7.556357e-05 | Scale: 524288.0
+Step 44900/50000 | Loss: 1.3594 | LR: 7.497773e-05 | Scale: 524288.0
+Step 45000/50000 | Loss: 1.5799 | LR: 7.440280e-05 | Scale: 524288.0
+Checkpoint saved at step 45000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 45100/50000 | Loss: 1.6073 | LR: 7.383883e-05 | Scale: 524288.0
+Step 45200/50000 | Loss: 1.4429 | LR: 7.328582e-05 | Scale: 1048576.0
+Step 45300/50000 | Loss: 1.4251 | LR: 7.274382e-05 | Scale: 1048576.0
+Step 45400/50000 | Loss: 1.4095 | LR: 7.221283e-05 | Scale: 1048576.0
+Step 45500/50000 | Loss: 1.4971 | LR: 7.169289e-05 | Scale: 1048576.0
+Checkpoint saved at step 45500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 45600/50000 | Loss: 1.5239 | LR: 7.118401e-05 | Scale: 1048576.0
+Step 45700/50000 | Loss: 1.4757 | LR: 7.068622e-05 | Scale: 1048576.0
+Step 45800/50000 | Loss: 1.4607 | LR: 7.019954e-05 | Scale: 1048576.0
+Step 45900/50000 | Loss: 1.5139 | LR: 6.972398e-05 | Scale: 1048576.0
+Step 46000/50000 | Loss: 1.4994 | LR: 6.925958e-05 | Scale: 1048576.0
+Checkpoint saved at step 46000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 46100/50000 | Loss: 1.4922 | LR: 6.880634e-05 | Scale: 1048576.0
+Step 46200/50000 | Loss: 1.5065 | LR: 6.836430e-05 | Scale: 1048576.0
+Step 46300/50000 | Loss: 1.4992 | LR: 6.793346e-05 | Scale: 1048576.0
+Step 46400/50000 | Loss: 1.4267 | LR: 6.751385e-05 | Scale: 1048576.0
+Step 46500/50000 | Loss: 1.4455 | LR: 6.710548e-05 | Scale: 1048576.0
+Checkpoint saved at step 46500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 46600/50000 | Loss: 1.5529 | LR: 6.670837e-05 | Scale: 1048576.0
+Step 46700/50000 | Loss: 1.4230 | LR: 6.632254e-05 | Scale: 1048576.0
+Step 46800/50000 | Loss: 1.5772 | LR: 6.594801e-05 | Scale: 1048576.0
+Step 46900/50000 | Loss: 1.4806 | LR: 6.558478e-05 | Scale: 1048576.0
+Step 47000/50000 | Loss: 1.3822 | LR: 6.523289e-05 | Scale: 1048576.0
+Checkpoint saved at step 47000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 47100/50000 | Loss: 1.4925 | LR: 6.489233e-05 | Scale: 1048576.0
+Step 47200/50000 | Loss: 1.3469 | LR: 6.456637e-05 | Scale: 1048576.0
+Step 47300/50000 | Loss: 1.4180 | LR: 6.424843e-05 | Scale: 1048576.0
+Step 47400/50000 | Loss: 1.4484 | LR: 6.394187e-05 | Scale: 1048576.0
+Step 47500/50000 | Loss: 1.4796 | LR: 6.364671e-05 | Scale: 1048576.0
+Checkpoint saved at step 47500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 47600/50000 | Loss: 1.3823 | LR: 6.336296e-05 | Scale: 1048576.0
+Step 47700/50000 | Loss: 1.4156 | LR: 6.309063e-05 | Scale: 1048576.0
+Step 47800/50000 | Loss: 1.4506 | LR: 6.282974e-05 | Scale: 1048576.0
+Step 47900/50000 | Loss: 1.5046 | LR: 6.258029e-05 | Scale: 1048576.0
+Step 48000/50000 | Loss: 1.3437 | LR: 6.234229e-05 | Scale: 1048576.0
+Checkpoint saved at step 48000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 48100/50000 | Loss: 1.4864 | LR: 6.211576e-05 | Scale: 1048576.0
+Step 48200/50000 | Loss: 1.4365 | LR: 6.190071e-05 | Scale: 1048576.0
+Step 48300/50000 | Loss: 1.4221 | LR: 6.169714e-05 | Scale: 1048576.0
+Step 48400/50000 | Loss: 1.5057 | LR: 6.150506e-05 | Scale: 1048576.0
+Step 48500/50000 | Loss: 1.4963 | LR: 6.132449e-05 | Scale: 1048576.0
+Checkpoint saved at step 48500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 48600/50000 | Loss: 1.5051 | LR: 6.115542e-05 | Scale: 1048576.0
+Step 48700/50000 | Loss: 1.4150 | LR: 6.099787e-05 | Scale: 1048576.0
+Step 48800/50000 | Loss: 1.4182 | LR: 6.085184e-05 | Scale: 1048576.0
+Step 48900/50000 | Loss: 1.4370 | LR: 6.071735e-05 | Scale: 1048576.0
+Step 49000/50000 | Loss: 1.4512 | LR: 6.059438e-05 | Scale: 1048576.0
+Checkpoint saved at step 49000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 49100/50000 | Loss: 1.4019 | LR: 6.048296e-05 | Scale: 1048576.0
+Step 49200/50000 | Loss: 1.4168 | LR: 6.038309e-05 | Scale: 2097152.0
+Step 49300/50000 | Loss: 1.4852 | LR: 6.029559e-05 | Scale: 1048576.0
+Step 49400/50000 | Loss: 1.3412 | LR: 6.021870e-05 | Scale: 1048576.0
+Step 49500/50000 | Loss: 1.4500 | LR: 6.015336e-05 | Scale: 1048576.0
+Checkpoint saved at step 49500: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Step 49600/50000 | Loss: 1.4836 | LR: 6.009959e-05 | Scale: 1048576.0
+Step 49700/50000 | Loss: 1.4951 | LR: 6.005774e-05 | Scale: 524288.0
+Step 49800/50000 | Loss: 1.4009 | LR: 6.002698e-05 | Scale: 524288.0
+Step 49900/50000 | Loss: 1.4350 | LR: 6.000778e-05 | Scale: 524288.0
+Step 50000/50000 | Loss: 1.5331 | LR: 6.000015e-05 | Scale: 524288.0
+Checkpoint saved at step 50000: /content/drive/MyDrive/sprog_checkpoints/tinystories_run_v3/latest.ckpt
+Training finished.
