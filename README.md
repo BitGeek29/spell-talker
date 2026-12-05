@@ -11,7 +11,20 @@ Topics (Tags):llm, reasoning, reasoning-models, pytorch, small-language-models, 
 
 [www.reddit.com/r/deeplearning/comments/1y948j5/built_3_llm_architectures_from_scratch_in_pure](https://www.reddit.com/r/deeplearning/comments/1y948j5/built_3_llm_architectures_from_scratch_in_pure). [www.reddit.com/r/machinelearningnews/comments/1y94b0s/open_source_spelltalker_fromscratch_pytorch](https://www.reddit.com/r/machinelearningnews/comments/1y94b0s/open_source_spelltalker_fromscratch_pytorch).
 
+## Model Benchmarking
 
+![Benchmarks GIF](benchmarks.gif)
+
+**Want to verify the results yourself?**
+
+You can independently reproduce and verify the benchmarks:
+
+1. Download `results_dense_vs_moe.json`.
+2. Open `M Race · Compare models.html` in your browser.
+3. Load the downloaded JSON results.
+4. Run all tests to compare the models and verify the benchmark results.
+
+Explore the results yourself and see how Dense and MoE models compare!
 
 ## Model Charts
 
