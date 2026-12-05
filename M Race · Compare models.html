@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TinyStories Race · 3 models</title>
+<style>
+:root{color-scheme:dark;--bg:#050806;--card:#080d0a;--line:#1a231d;--tx:#e6ece8;--mut:#8a978f;--g:#7bb81f;--g2:#b4f03a;--gd:#2f4a0a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--tx);font:14px/1.4 Inter,system-ui,sans-serif}
+.top{padding:14px 16px 16px;border-bottom:1px solid var(--line)}
+textarea{width:100%;height:78px;resize:vertical;background:#070b09;border:1px solid var(--line);border-radius:8px;color:var(--tx);font:16px/1.4 inherit;padding:12px 14px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:14px}
+.chip{background:#0b110e;border:1px solid var(--line);color:var(--tx);border-radius:999px;padding:6px 12px;font-size:12px;cursor:pointer}
+.chip:hover,.chip.on{border-color:var(--g);color:var(--g2)}
+.sp{flex:1}
+label{color:var(--mut);font-size:13px;display:flex;gap:6px;align-items:center}
+select,.btn{background:#0b110e;border:1px solid var(--line);color:var(--tx);border-radius:8px;padding:10px 14px;font:inherit;cursor:pointer}
+.go{background:var(--gd);border-color:#4c7a10;color:#d6f58a;font-weight:600}
+.go:hover{background:#3b5c0c}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;padding:18px 16px}
+.card{background:var(--card);border:1px solid var(--line);border-top:2px solid var(--c);border-radius:0 0 4px 4px;min-width:0}
+.hd{display:flex;gap:14px;align-items:center;padding:16px}
+.hd h3{margin:0;font-size:17px;outline:0}.hd small{color:var(--mut);font-size:12px}
+.st{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;padding:0 16px 12px}
+.st b{display:block;font-size:22px}.st span{font-size:10px;color:var(--mut);letter-spacing:.08em}
+svg.sl{display:block;width:100%;height:40px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rl{padding:12px 16px 6px;font-size:11px;color:var(--mut);letter-spacing:.08em}
+.out{margin:0 16px 12px;height:210px;overflow:auto;font:12.5px/1.45 ui-monospace,Menlo,monospace;color:#cbd5cf;white-space:pre-wrap;border-right:3px solid #1a231d}
+.sc{display:flex;gap:8px;padding:0 16px 16px;flex-wrap:wrap}
+.sc i{font-style:normal;border:1px solid var(--line);border-radius:6px;padding:3px 8px;font-size:11px;color:var(--mut)}.sc i b{color:var(--g2)}
+.sum{padding:0 16px 24px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:560px}th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;font-size:12.5px}th{color:var(--mut);font-weight:500}
+h4{margin:0 0 10px;font-size:13px;color:var(--mut);letter-spacing:.08em}
+</style></head><body>
+<div class="top">
+<textarea id="q" spellcheck="false"></textarea>
+<div class="bar" id="chips"></div>
+<div class="bar">
+<span id="note" style="color:var(--mut);font-size:12px">Dummy mode: simulated completions, no model is called. Click a model name to rename it.</span><span class="sp"></span>
+<label><input type="checkbox" id="fair"> Fair timing (one at a time)</label>
+<label>max tokens</label>
+<select id="mt"><option>256</option><option>1000</option><option selected>16000</option></select>
+<button class="btn go" id="race">Race all ▸</button>
+<button class="btn" id="all">Run all tests</button>
+<button class="btn" id="load">Load results.json</button><input type="file" id="file" accept=".json" hidden>
+<label>loops <select id="lp" hidden></select></label>
+<label>replay <select id="spd"><option value="1">×1</option><option value="4" selected>×4</option><option value="20">×20</option></select></label>
+<button class="btn" id="stop">Stop</button>
+</div></div>
+<div class="grid" id="grid"></div>
+<div class="sum" id="sum"></div>
+<script>
+const M=[
+{n:'Model A',s:'tiny · 1 layer · demo',x:1,c:'#2f6b12',sp:70,q:0},
+{n:'Model B',s:'small · 4 layers · demo',x:2,c:'#6fb51e',sp:48,q:1},
+{n:'Model C',s:'base · 8 layers · demo',x:4,c:'#b4f03a',sp:29,q:2}];
+// [chip, prompt, [out A,B,C], [[grammar,creativity,consistency] x3]]
+let T=[
+['Soup','Tom pours soup for Jane. Jane takes a spoonful and makes a face. The soup is',['good. She eats it. They eat.','too bitter. She says, “I don’t like it.” Tom is sorry and offers bread.','very bitter. Jane does not like it. Tom is sorry. He finds bread and cheese and says, “These are sweet and yummy.” Jane is happy.'],[[5,3,3],[7,5,7],[9,6,9]]],
+['Factual 1','Alice was so tired when she got back home so she went',['home.','to bed.','straight to bed with a big smile.'],[[4,2,2],[8,3,8],[9,4,9]]],
+['Factual 2','Jack and Lily saw a rainbow after a rainy day. Jack said, “Look, Lily. A rainbow has',['a rainbow!','many colors.','red, orange, yellow, green, blue, and purple!'],[[3,2,2],[8,4,7],[9,6,9]]],
+['Factual 3','“Can cows fly?”, Alice asked her mother.',['Her mother smiled and said, “Yes, let’s go!”','“No, they can’t fly,” her mother said.','Her mother smiled and said, “No, sweetheart, cows can’t fly.”'],[[6,3,2],[8,4,8],[9,5,9]]],
+['Reasoning 1','Lily likes cats and dogs. She asked her mom for a dog and her mom said no, so instead she asked',['her mom.','her dad for a dog.','her dad for a cat.'],[[5,2,3],[7,3,5],[9,5,9]]],
+['Reasoning 2','Jack told Mary, “If you give me your banana, I’ll give you my apple.” Mary gave Jack her banana so',['she gave him a big hug.','he could have it.','he could give her the apple.'],[[5,3,3],[7,3,5],[9,4,9]]],
+['Reasoning 3','Lily and Ben argued. Ben said cake is much better than ice cream and Lily said that',['it was too expensive.','cake is yucky.','ice cream is better than cake.'],[[6,3,4],[7,4,6],[9,5,9]]],
+['Context 1','“Hi Jane, have you seen Alice? I can’t find her anywhere,” said Jack.',['Jane looked around, but she couldn’t find her.','Jane smiled and said, “Yes, let’s go!”','Jane smiled and said, “Don’t worry Jack, I’ll help you find her.”'],[[6,2,4],[6,3,3],[9,5,9]]],
+['Context 2','Max had two dogs, one white and one black. He told the kid, “I see you have a brown dog. I also have',['a leash.','a dog.','two dogs.'],[[3,2,2],[6,2,5],[9,3,9]]],
+['Story: ladder','Lucy climbed a ladder leaning on a wall, but it fell and she was stuck. A nearby park ranger shouted out, “',['What are you doing here?” Lucy said, “I’m going to help!” They went to the park and had fun.','What are you doing up there?” Lucy said she was trying to reach the top. The ranger helped her down.','What are you doing up there, little one?” Lucy replied, “It fell and I’m stuck!” The ranger lifted her safely down and she ran off to explore.'],[[6,3,2],[7,5,6],[9,6,9]]],
+['Story: pumpkin','Once upon a time there was a pumpkin that could speak. It was sad because it couldn’t move. Every day, it would say',['hello to the pumpkin. A girl came. They were happy.','“I want to move!” A little girl said, “Can I help you?” They moved around the garden together.','hello to everyone it met. A little girl asked why it was sad and promised to help. They walked to a place where the pumpkin could be happy.'],[[4,4,3],[8,7,8],[9,7,9]]],
+['Story: cat','A mean-looking man wanted to take Katie’s black cat, to which she replied, “This cat belongs',['to me.” Katie said, “No, I want to be your friend.” Katie said, “No, I want to be your friend.”','to me!” The man was surprised by her courage and gave the cat back.','to me!” The man didn’t listen. He grabbed the cat and ran away. Katie never saw her cat again.'],[[2,1,1],[8,4,7],[8,5,8]]],
+['Instruct: fish','Write a story containing the words: dive, job, sorry. Summary: A fish finds a shiny rock, but his friends are sad about having no food, then they play with it.',['A fish found a rock. He wanted to play with it. A wind blew it away.','Bob had a job. He dove deep and found a shiny rock. His friends were sad. Bob felt sorry, and they played together.','Bob’s job was to dive for food. He found a shiny rock instead. He felt sorry, but his friends said, “We can play with it.”'],[[5,3,5],[7,6,8],[8,6,9]]]];
+const $=s=>document.querySelector(s),sleep=ms=>new Promise(r=>setTimeout(r,ms));
+let stop=false,res=[],R=null,RR={};
+$('#grid').innerHTML=M.map((m,i)=>`<div class="card" style="--c:${m.c}"><div class="hd"><svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="${m.c}" stroke-width="${1+m.x}" opacity=".85"/><text x="20" y="25" text-anchor="middle" fill="${m.c}" font-size="12">×${m.x}</text></svg><div><h3 contenteditable>${m.n}</h3><small>${m.s}</small></div></div>
+<div class="st"><div><b id="t${i}">0</b><span>TOKENS</span></div><div><b id="r${i}">0</b><span>TOK/S</span></div><div><b id="e${i}">0.0s</b><span>ELAPSED</span></div><div><b id="f${i}">0</b><span>TFLOPS</span></div></div>
+<svg class="sl" viewBox="0 0 100 40" preserveAspectRatio="none"><polyline id="p${i}" fill="none" stroke="${m.c}" stroke-width="1.5" points="0,36 100,30"/></svg>
+<div class="rl">OUTPUT</div><div class="out" id="o${i}"></div><div class="sc" id="s${i}"></div></div>`).join('');
+$('#chips').innerHTML=T.map((t,i)=>`<button class="chip" data-i="${i}">${t[0]}</button>`).join('');
+$('#chips').onclick=e=>{const i=e.target.dataset.i;if(i!=null)pick(+i)};
+function pick(i){document.querySelectorAll('.chip').forEach((c,j)=>c.classList.toggle('on',i==j));$('#q').value=T[i][1]}
+pick(0);
+async function lane(i,text,cap){
+ const m=M[i],o=$('#o'+i),pts=[];o.textContent='';$('#s'+i).innerHTML='';
+ const tot=Math.min(Math.ceil(text.length/4),cap),t0=performance.now();let n=0;
+ while(n<tot&&!stop){
+  n=Math.min(tot,n+1+(m.x===1?2:m.x===2?1:0));
+  o.textContent=text.slice(0,n*4);o.scrollTop=o.scrollHeight;
+  const el=(performance.now()-t0)/1000,rate=m.sp*(0.9+Math.random()*.2);
+  $('#t'+i).textContent=n;$('#r'+i).textContent=Math.round(rate);$('#e'+i).textContent=el.toFixed(1)+'s';$('#f'+i).textContent=(55+m.x*2.2+Math.random()).toFixed(1);
+  pts.push(`${Math.min(100,n/tot*100)},${36-Math.min(30,rate/3)+Math.random()*2}`);$('#p'+i).setAttribute('points',pts.join(' '));
+  await sleep(1000/(m.sp*(m.x===1?.9:1.5)));
+ }
+}
+async function race(){
+ if(R)return raceReal();
+ stop=false;const p=$('#q').value.trim(),t=T.find(x=>x[1]===p),cap=+$('#mt').value,sc=t?t[3]:null;
+ const txt=i=>t?t[2][i]:['…','That sounds like fun.','Then something unexpected happened, and they all smiled.'][i];
+ if($('#fair').checked)for(let i=0;i<3;i++)await lane(i,txt(i),cap);else await Promise.all([0,1,2].map(i=>lane(i,txt(i),cap)));
+ if(sc&&!stop){sc.forEach((s,i)=>$('#s'+i).innerHTML=['Grammar','Creativity','Consistency'].map((k,j)=>`<i>${k} <b>${s[j]}/10</b></i>`).join(''));
+  res=res.filter(r=>r.n!==t[0]);res.push({n:t[0],s:sc});table()}
+}
+function table(){
+ const avg=i=>['0','1','2'].map(k=>(res.reduce((a,r)=>a+r.s[i][k],0)/res.length).toFixed(1));
+ $('#sum').innerHTML=`<h4>RESULTS · ${res.length} TEST${res.length>1?'S':''} · GRAMMAR / CREATIVITY / CONSISTENCY (SIMULATED)</h4><table><tr><th>Test</th>${M.map(m=>`<th>${m.n}</th>`).join('')}</tr>${res.map(r=>`<tr><td>${r.n}</td>${r.s.map(s=>`<td>${s.join(' / ')}</td>`).join('')}</tr>`).join('')}<tr><th>Average</th>${[0,1,2].map(i=>`<th style="color:var(--g2)">${avg(i).join(' / ')}</th>`).join('')}</tr></table>`;
+}
+$('#race').onclick=race;
+const names=()=>[...new Set(R.map(r=>r.model))];
+function cards(nm){
+ const col=i=>['#2f6b12','#6fb51e','#b4f03a','#2bb7a5','#d9a21b','#c46bd1','#e5654f','#4f8de5'][i%8];
+ $('#grid').innerHTML=nm.map((n,i)=>{const c=col(i);return `<div class="card" style="--c:${c}"><div class="hd"><svg width="40" height="40" viewBox="0 0 40 40"><circle cx="20" cy="20" r="17" fill="none" stroke="${c}" stroke-width="3" opacity=".85"/><text x="20" y="25" text-anchor="middle" fill="${c}" font-size="12">·</text></svg><div><h3 contenteditable></h3><small></small></div></div><div class="st"><div><b id="t${i}">0</b><span>TOKENS</span></div><div><b id="r${i}">0</b><span>TOK/S</span></div><div><b id="e${i}">0.0s</b><span>ELAPSED</span></div><div><b id="f${i}">0</b><span>TFLOPS</span></div></div><svg class="sl" viewBox="0 0 100 40" preserveAspectRatio="none"><polyline id="p${i}" fill="none" stroke="${c}" stroke-width="1.5" points="0,36 100,30"/></svg><div class="rl">OUTPUT</div><div class="out" id="o${i}"></div><div class="sc" id="s${i}"></div></div>`}).join('');
+ $('#race').textContent=`Race ${nm.length} model${nm.length>1?'s':''} ▸`;
+}
+async function laneReal(i,rec,cap){
+ const o=$('#o'+i),pts=[];o.textContent='';$('#s'+i).innerHTML='';
+ if(!rec){o.textContent='No result in results.json for this test / loop count.';return}
+ const tot=Math.max(1,Math.min(rec.tokens,cap)),sp=+$('#spd').value,len=Math.round(rec.output.length*tot/Math.max(1,rec.tokens));let n=0;
+ while(n<tot&&!stop){
+  n=Math.min(tot,n+Math.max(1,Math.round(rec.tok_s*0.05*sp)));
+  o.textContent=rec.output.slice(0,Math.round(len*n/tot));o.scrollTop=o.scrollHeight;
+  $('#t'+i).textContent=n;$('#r'+i).textContent=Math.round(rec.tok_s);$('#e'+i).textContent=(n/Math.max(rec.tok_s,.01)).toFixed(1)+'s';$('#f'+i).textContent='–';
+  pts.push(`${n/tot*100},${36-Math.min(30,rec.tok_s/3)}`);$('#p'+i).setAttribute('points',pts.join(' '));
+  await sleep(50);
+ }
+ if(stop)return;
+ o.textContent=rec.output.slice(0,len);
+ $('#s'+i).innerHTML=`<i>${rec.pass===undefined?'no keyword check':rec.pass?'<b>PASS</b>':'FAIL'}</i><i>repeat-4gram <b>${rec.rep4}</b></i>`+(rec.words_used!=null?`<i>required words <b>${Math.round(rec.words_used*100)}%</b></i>`:'');
+}
+async function raceReal(){
+ stop=false;const p=$('#q').value.trim(),t=T.find(x=>x[1]===p);if(!t)return;
+ const nm=names(),lp=$('#lp').value,cap=+$('#mt').value;
+ const recs=nm.map((n,i)=>R.find(r=>r.model===n&&r.test===t[0]&&(r.loops==null||String(r.loops)===lp)));
+ document.querySelectorAll('.card').forEach((c,i)=>{const tx=c.querySelector('svg text');if(tx)tx.textContent=recs[i]&&recs[i].loops!=null?'×'+recs[i].loops:'·'});
+ if($('#fair').checked)for(let i=0;i<recs.length;i++)await laneReal(i,recs[i],cap);else await Promise.all(recs.map((_,i)=>laneReal(i,recs[i],cap)));
+ if(!stop){RR[t[0]]=recs;rtable(nm)}
+}
+function rtable(nm){
+ const ks=Object.keys(RR),cell=r=>!r?'–':`${r.pass===undefined?'':(r.pass?'PASS · ':'FAIL · ')}rep4 ${r.rep4} · ${Math.round(r.tok_s)} tok/s`;
+ const avg=i=>{const a=ks.map(k=>RR[k][i]).filter(Boolean),c=a.filter(r=>r.pass!==undefined);return `${c.filter(r=>r.pass).length}/${c.length} pass · rep4 ${(a.reduce((s,r)=>s+r.rep4,0)/Math.max(1,a.length)).toFixed(2)}`};
+ $('#sum').innerHTML=`<h4>RESULTS FROM results.json · ${ks.length} TEST${ks.length>1?'S':''}${$('#lp').hidden?'':' · LOOPS '+$('#lp').value}</h4><table><tr><th>Test</th>${nm.map(n=>`<th>${n}</th>`).join('')}</tr>${ks.map(k=>`<tr><td>${k}</td>${nm.map((_,i)=>`<td>${cell(RR[k][i])}</td>`).join('')}</tr>`).join('')}<tr><th>Summary</th>${nm.map((_,i)=>`<th style="color:var(--g2)">${avg(i)}</th>`).join('')}</tr></table>`;
+}
+$('#load').onclick=()=>$('#file').click();
+$('#lp').onchange=()=>{RR={};$('#sum').innerHTML=''};
+$('#file').onchange=async e=>{
+ let d;try{d=JSON.parse(await e.target.files[0].text());if(!Array.isArray(d)||!d.length)throw 0}catch(x){$('#note').textContent='Could not read that file: expected the results.json array written by spell_talker_eval.py.';return}
+ R=d;RR={};stop=true;const nm=names();cards(nm);
+ document.querySelectorAll('.card').forEach((c,i)=>{c.querySelector('h3').textContent=nm[i]||'(no model)';c.querySelector('small').textContent=nm[i]?R.filter(r=>r.model===nm[i]).length+' recorded runs':'–';$('#o'+i).textContent='';$('#s'+i).innerHTML=''});
+ const lps=[...new Set(R.map(r=>r.loops).filter(l=>l!=null))].sort((a,b)=>a-b);
+ $('#lp').innerHTML=lps.map(l=>`<option>${l}</option>`).join('');$('#lp').hidden=!lps.length;
+ const seen=new Map();R.forEach(r=>seen.has(r.test)||seen.set(r.test,r.prompt));
+ T=[...seen].map(([k,v])=>[k,v,[],[]]);
+ $('#chips').innerHTML=T.map((t,i)=>`<button class="chip" data-i="${i}">${t[0]}</button>`).join('');
+ pick(0);$('#sum').innerHTML='';
+ $('#note').textContent=`Replaying results.json · ${R.length} recorded runs · real outputs, no simulation.`;
+ e.target.value='';
+};
+$('#stop').onclick=()=>stop=true;
+$('#all').onclick=async()=>{res=[];stop=false;for(let i=0;i<T.length&&!stop;i++){pick(i);await race()}};
+</script></body></html>
