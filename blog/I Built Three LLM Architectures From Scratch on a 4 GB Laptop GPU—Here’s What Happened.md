@@ -127,3 +127,11 @@ Moving from a 4 GB consumer card to a 16 GB Tesla T4 changes a few practical dyn
 ## Try the Checkpoints and Verify the Benchmarks Yourself
 
 All three pretrained checkpoints (`spell-talker-42m-dense`, `spell-talker-117m-a67m-moe`, and `spell-talker-20m-looped`) are open-source under the **Apache 2.0** license on Hugging Face under `BitGeek29`, alongside the full PyTorch training notebooks and a zero-dependency browser comparison tool (`M Race · Compare models.html`) in the GitHub repository so you can inspect side-by-side outputs locally.
+
+![Benchmarks GIF](/benchmarks.gif)
+
+End Board — references
+
+Github Repo: https://github.com/BitGeek29/spell-talker
+Huggingface: https://huggingface.co/BitGeek29/models
+Reddit: https://www.reddit.com/r/deeplearning/comments/1y948j5/built_3_llm_architectures_from_scratch_in_pure
