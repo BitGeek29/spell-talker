@@ -11,6 +11,16 @@ Topics (Tags):llm, reasoning, reasoning-models, pytorch, small-language-models, 
 
 [www.reddit.com/r/deeplearning/comments/1y948j5/built_3_llm_architectures_from_scratch_in_pure](https://www.reddit.com/r/deeplearning/comments/1y948j5/built_3_llm_architectures_from_scratch_in_pure). [www.reddit.com/r/machinelearningnews/comments/1y94b0s/open_source_spelltalker_fromscratch_pytorch](https://www.reddit.com/r/machinelearningnews/comments/1y94b0s/open_source_spelltalker_fromscratch_pytorch).
 
+## Blog
+
+> 📖 **Read the full write-up!** Dive into the architecture breakdowns, training benchmarks, and lessons learned on Medium:
+>
+> [![Medium - Read the Article](https://img.shields.io/badge/Medium-Read_the_Article-12100E.svg?logo=medium&logoColor=white)](https://medium.com/@shaikhhaseeb301/i-built-three-llm-architectures-from-scratch-on-a-4-gb-laptop-gpu-heres-what-happened-70fd5e688253)
+> [![DEV - Read the Article](https://img.shields.io/badge/DEV-Read_the_Article-0A0A0A.svg?logo=devdotto&logoColor=white)](https://dev.to/bitgeek29/i-built-three-llm-architectures-from-scratch-on-a-4-gb-laptop-gpu-heres-what-happened-2g46)
+
+- **Medium:** [https://medium.com/@shaikhhaseeb301/i-built-three-llm-architectures-from-scratch-on-a-4-gb-laptop-gpu-heres-what-happened-70fd5e688253](https://medium.com/@shaikhhaseeb301/i-built-three-llm-architectures-from-scratch-on-a-4-gb-laptop-gpu-heres-what-happened-70fd5e688253)
+- **DEV Community:** [https://dev.to/bitgeek29/i-built-three-llm-architectures-from-scratch-on-a-4-gb-laptop-gpu-heres-what-happened-2g46](https://dev.to/bitgeek29/i-built-three-llm-architectures-from-scratch-on-a-4-gb-laptop-gpu-heres-what-happened-2g46)
+
 ## Model Benchmarking
 
 ![Benchmarks GIF](benchmarks.gif)
